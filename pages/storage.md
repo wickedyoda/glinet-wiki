@@ -6,7 +6,7 @@ Network storage turns a USB drive or MicroSD(TF) card attached to a GL.iNet rout
 
 - The power consumption of a USB hard drive is high. Use it with an external power supply, otherwise it may malfunction.
 - Some models have a USB port or MicroSD slot but limited storage space, and do not support network storage.
-- The web Admin Panel only manages shared folders. To manage files on the device itself, use the [GL.iNet mobile app](https://www.gl-inet.com/app/#download-app-glinet).
+- The web Admin Panel only manages shared folders. To manage files on the device itself, use the [GL.iNet mobile app](https://www.gl-inet.com/pages/app).
 
 ## Supported models
 

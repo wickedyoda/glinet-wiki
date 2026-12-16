@@ -16,6 +16,20 @@ Thanks for wanting to improve the GL.iNet & r/GlInet wiki.
 - **No secrets.** Do not publish device serial numbers, e-mail addresses, VPN keys, Wi-Fi credentials or other personal data.
 - **No marketing tone.** Neutral, practical, second person for instructions.
 
+## Maintenance tooling
+
+`scripts/wiki.py` is the maintenance tool (Python 3 standard library only):
+
+```bash
+python3 scripts/wiki.py verify            # structure + link checks (what CI runs)
+python3 scripts/wiki.py verify --live     # also HTTP-checks every external URL
+python3 scripts/wiki.py query "flint 3 wireguard" --source all
+python3 scripts/wiki.py update            # dry run: docs freshness, dead links, recent threads
+python3 scripts/wiki.py update --write    # apply redirect fixes and refresh recent threads
+```
+
+`verify` runs in CI on every pull request and on pushes to `main`, and is a required check for merging.
+
 ## Local preview
 
 The wiki is plain Markdown rendered by [docsify](https://docsify.js.org/) on GitHub Pages. Open `index.html` through any static file server, or just read the Markdown files directly in the repository.
