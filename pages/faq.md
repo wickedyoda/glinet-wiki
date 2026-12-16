@@ -77,11 +77,11 @@ The docs page [Cannot access web Admin Panel](https://docs.gl-inet.com/router/en
 
 ## KVM devices
 
-Most KVM documentation pages are troubleshooting entries, collected under the KVM [FAQ](https://docs.gl-inet.com/kvm/en/docs/faq/). Examples by title: [remote screen goes blank or shows no HDMI signal](https://docs.gl-inet.com/kvm/en/docs/faq/remote_screen_goes_blank_no_hdmi_signal/), [remote screen does not show the BIOS interface](https://docs.gl-inet.com/kvm/en/docs/faq/remote_screen_does_not_show_bios_interface/), [no audio from the controlled device](https://docs.gl-inet.com/kvm/en/docs/faq/no_audio_from_the_controlled_device/) and [difference between Absolute mouse and Relative mouse](https://docs.gl-inet.com/kvm/en/docs/faq/difference_between_absolute_and_relative_mouse/). See [KVM](kvm.md).
+Most KVM documentation pages are troubleshooting entries, collected under the KVM [FAQ](https://docs.gl-inet.com/kvm/en/faq/). Examples by title: [remote screen goes blank or shows no HDMI signal](https://docs.gl-inet.com/kvm/en/faq/remote_screen_goes_blank_no_hdmi_signal/), [remote screen does not show the BIOS interface](https://docs.gl-inet.com/kvm/en/faq/remote_screen_does_not_show_bios_interface/), [no audio from the controlled device](https://docs.gl-inet.com/kvm/en/faq/no_audio_from_the_controlled_device/) and [difference between Absolute mouse and Relative mouse](https://docs.gl-inet.com/kvm/en/faq/difference_between_absolute_and_relative_mouse/). See [KVM](kvm.md).
 
 ## Where to ask
 
-- The official documentation pages end with "Still have questions? Visit our Community Forum or Contact us", pointing to [forum.gl-inet.com](https://forum.gl-inet.com) and the [contact page](https://www.gl-inet.com/contacts/).
+- The official documentation pages end with "Still have questions? Visit our Community Forum or Contact us", pointing to [forum.gl-inet.com](https://forum.gl-inet.com) and the [contact page](https://www.gl-inet.com/pages/contact-us).
 - Forum thread on the same subject: [How to get support quickly](https://forum.gl-inet.com/t/how-to-get-support-quickly/35768) (title only).
 - The wiki's [Support & community](support.md) page covers log collection and how official support works.
 - The docs [FAQ index](https://docs.gl-inet.com/router/en/4/faq/) lists every official FAQ page; [How to remotely access the web Admin Panel of a GL.iNet Router?](https://docs.gl-inet.com/router/en/4/faq/remote_access_web_admin_panel/) covers remote support access.
@@ -104,7 +104,7 @@ Most KVM documentation pages are troubleshooting entries, collected under the KV
 - [How can I find all MAC addresses of my device?](https://docs.gl-inet.com/router/en/4/faq/how_can_i_know_the_lan_wifi_mac/)
 - [Connect a GL.iNet router to public hotspots with a Captive Portal](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/)
 - [Why is my VPN speed slower than expected?](https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/)
-- [FAQ, KVM](https://docs.gl-inet.com/kvm/en/docs/faq/)
+- [FAQ, KVM](https://docs.gl-inet.com/kvm/en/faq/)
 - [Slate AX or Beryl AX?](https://www.reddit.com/r/GlInet/comments/1agodo7/feedback_requested_did_my_research_still_cant/)
 - [WireGuard DNS not being used?](https://www.reddit.com/r/GlInet/comments/171z7ux/wireguard_dns_not_being_used/)
 - [Disappointed with Beryl AX](https://www.reddit.com/r/GlInet/comments/1axvgdm/disappointed_with_beryl_ax/)

@@ -12,7 +12,7 @@ Three English documentation repositories from the [gl-inet](https://github.com/g
 |---|---:|---|---|
 | Router Docs 4 (`docs4.x`) | 237 | Current firmware (v4.x) interface guides, tutorials, FAQ, model user guides | [docs.gl-inet.com/router/en/4](https://docs.gl-inet.com/router/en/4/) |
 | Router Docs 3 (`docs3.x`) | 289 | Legacy firmware (v3.x) documentation | [docs.gl-inet.com/router/en/3](https://docs.gl-inet.com/router/en/3/) |
-| KVM docs (`docs-kvm`) | 101 | KVM-over-IP products and GLKVM | [docs.gl-inet.com/kvm](https://docs.gl-inet.com/kvm/en/latest/) |
+| KVM docs (`docs-kvm`) | 101 | KVM-over-IP products and GLKVM | [docs.gl-inet.com/kvm](https://docs.gl-inet.com/kvm/en/) |
 
 Each page was indexed with its title, headings, canonical URL and body text. Official docs are treated as the authoritative source for product behaviour in this wiki.
 
