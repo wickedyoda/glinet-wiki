@@ -1,0 +1,21 @@
+# Contributing
+
+Thanks for wanting to improve the GL.iNet & r/GlInet wiki.
+
+## How to contribute
+
+1. Open an issue describing a correction, an outdated page, or a new page you want to add.
+2. Or fork the repository, make the change on a branch, and open a pull request.
+
+## House rules
+
+- **Cite your source.** Every factual claim should link to an official GL.iNet docs page or a specific community thread (Reddit permalink or forum.gl-inet.com topic). If the docs do not cover something, say so rather than filling the gap.
+- **Keep the source classes distinct.** Official documentation is authoritative. Community posts are labelled as community reports ("users on r/GlInet report…") and linked to the post.
+- **Match the page structure.** One H1 title, a short intro paragraph, `##` thematic sections, and a `## Sources` list at the end.
+- **Respect version qualifiers.** Firmware UI text changes between releases; if a docs page applies to a firmware range, keep that qualifier in the text.
+- **No secrets.** Do not publish device serial numbers, e-mail addresses, VPN keys, Wi-Fi credentials or other personal data.
+- **No marketing tone.** Neutral, practical, second person for instructions.
+
+## Local preview
+
+The wiki is plain Markdown rendered by [docsify](https://docsify.js.org/) on GitHub Pages. Open `index.html` through any static file server, or just read the Markdown files directly in the repository.

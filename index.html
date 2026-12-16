@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GL.iNet &amp; r/GlInet Wiki</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Community wiki for the r/GlInet subreddit — GL.iNet routers, firmware, VPN, DNS, cellular and more, with sources." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css" media="(prefers-color-scheme: dark)" />
+  <style>
+    :root { --base-font-size: 16px; }
+    .sidebar { padding-top: 16px; }
+    .sidebar h1 small { font-weight: 400; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section code { word-break: break-word; }
+  </style>
+</head>
+<body>
+  <div id="app">Loading…</div>
+  <script>
+    window.$docsify = {
+      name: 'GL.iNet & r/GlInet Wiki',
+      repo: 'https://github.com/wickedyoda/glinet-wiki',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      homepage: 'README.md',
+      notFoundPage: true,
+      search: {
+        maxAge: 86400000,
+        paths: 'auto',
+        placeholder: 'Search the wiki…',
+        noData: 'No results.',
+        depth: 2
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-json.min.js"></script>
+</body>
+</html>
