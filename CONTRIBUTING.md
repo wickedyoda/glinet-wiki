@@ -30,6 +30,19 @@ python3 scripts/wiki.py update --write    # apply redirect fixes and refresh rec
 
 `verify` runs in CI on every pull request and on pushes to `main`, and is a required check for merging.
 
+## Reddit wiki export
+
+`reddit-wiki/` holds Reddit-ready copies of every page (flat markdown, links
+rewritten to `https://www.reddit.com/r/GlInet/wiki/<slug>`, docsify markup
+stripped) plus `launch-post.md`. Regenerate after editing pages:
+
+```bash
+python3 scripts/reddit_export.py
+```
+
+`verify` fails if the export is out of date. See `reddit-wiki/README.md` for the
+slug map and how to create the pages in the subreddit wiki.
+
 ## Local preview
 
 The wiki is plain Markdown rendered by [docsify](https://docsify.js.org/) on GitHub Pages. Open `index.html` through any static file server, or just read the Markdown files directly in the repository.
