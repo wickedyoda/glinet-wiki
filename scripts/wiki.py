@@ -50,6 +50,7 @@ ALLOWED_HOSTS = {
     "creativecommons.org",
     "docsify.js.org",
     "arctic-shift.photon-reddit.com",
+    "wickedyoda.github.io",
 }
 
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
@@ -139,17 +140,14 @@ def norm_docs_url(u: str) -> str:
 # --------------------------------------------------------------------------- verify
 
 def verify_links(path: Path):
-    """Return (problems, allowed_links, relative_links)."""
+    """Return (problems, allowed_links)."""
     text = path.read_text(encoding="utf-8")
     problems, links = [], []
     for m in LINK_RE.finditer(text):
         target = m.group(1)
         if target.startswith("#") or target.startswith("mailto:"):
             continue
-        if target.endswith(".md") or target.startswith("../") or target.endswith("/"):
-            if "://" in target:
-                links.append(target)
-                continue
+        if "://" not in target:
             resolved = (path.parent / target).resolve()
             if not resolved.exists():
                 problems.append(f"{path.relative_to(ROOT)}: relative link does not resolve: {target}")
@@ -162,7 +160,7 @@ def verify_links(path: Path):
         if host not in ALLOWED_HOSTS:
             problems.append(f"{path.relative_to(ROOT)}: host not allowed: {target}")
             continue
-        if host.endswith("reddit.com") and "/r/GlInet/comments/" not in target and "/r/GlInet" not in target:
+        if host in ("reddit.com", "www.reddit.com", "old.reddit.com") and "/r/GlInet" not in target:
             problems.append(f"{path.relative_to(ROOT)}: reddit link outside r/GlInet: {target}")
         if host == "forum.gl-inet.com":
             p = urllib.parse.urlparse(target).path
@@ -205,6 +203,33 @@ def cmd_verify(args) -> int:
         p, links = verify_links(f)
         problems += p
         all_links.update(links)
+
+    # reddit-wiki export must be up to date and link-clean
+    export_dir = ROOT / "reddit-wiki"
+    if export_dir.exists():
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import reddit_export  # noqa: PLC0415
+        expected = reddit_export.build()
+        for name, content in expected.items():
+            p = export_dir / name
+            if not p.exists():
+                problems.append(f"reddit-wiki: missing generated page {name}")
+            elif p.read_text(encoding="utf-8") != content:
+                problems.append(f"reddit-wiki/{name}: out of date (run scripts/reddit_export.py)")
+        for p in sorted(export_dir.glob("*.md")):
+            text = p.read_text(encoding="utf-8")
+            for mm in LINK_RE.finditer(text):
+                t = mm.group(1)
+                if t.endswith(".md") and "://" not in t:
+                    problems.append(f"reddit-wiki/{p.name}: relative .md link left: {t}")
+            for pp in verify_links(p)[0]:
+                problems.append(f"reddit-wiki/{p.name}: {pp}")
+        idx_text = (export_dir / "index.md").read_text(encoding="utf-8") if (export_dir / "index.md").exists() else ""
+        for name in expected:
+            if name == "index.md":
+                continue
+            if f"/wiki/{name[:-3]}" not in idx_text:
+                problems.append(f"reddit-wiki/index.md: does not link {name[:-3]}")
 
     # README must link every topic page
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
