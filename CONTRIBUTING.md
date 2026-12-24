@@ -43,6 +43,29 @@ python3 scripts/reddit_export.py
 `verify` fails if the export is out of date. See `reddit-wiki/README.md` for the
 slug map and how to create the pages in the subreddit wiki.
 
+### Auto-syncing the wiki pages to Reddit
+
+`.github/workflows/reddit-sync.yml` pushes the export to the subreddit wiki
+through Reddit's OAuth API on every push to `main` that touches `README.md`,
+`pages/`, or `reddit-wiki/` (and on manual dispatch with an optional dry run).
+
+One-time setup (must be done by the moderator account that owns the app):
+
+1. Create an app at https://www.reddit.com/prefs/apps — type **script**,
+   redirect URI `http://localhost:8080`, name `glinet-wiki-sync`.
+2. Mint a refresh token as that account:
+
+   ```bash
+   python3 scripts/reddit_token.py --client-id <id> --client-secret <secret> --username <mod>
+   ```
+
+3. Add the repo secrets `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`,
+   `REDDIT_REFRESH_TOKEN` (Settings → Secrets and variables → Actions).
+   Optional variable `REDDIT_USER_AGENT` overrides the default user agent.
+
+Pages map to Reddit wiki names `index` and `index/<slug>`; unchanged pages are
+skipped and the edit reason reads "Sync from github.com/wickedyoda/glinet-wiki".
+
 ## Local preview
 
 The wiki is plain Markdown rendered by [docsify](https://docsify.js.org/) on GitHub Pages. Open `index.html` through any static file server, or just read the Markdown files directly in the repository.

@@ -1,0 +1,44 @@
+name: Sync wiki to Reddit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "pages/**"
+      - "reddit-wiki/**"
+      - "scripts/reddit_export.py"
+      - "scripts/reddit_sync.py"
+      - ".github/workflows/reddit-sync.yml"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Report what would change without editing Reddit"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    name: Sync wiki to Reddit
+    runs-on: ubuntu-latest
+    env:
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+      REDDIT_REFRESH_TOKEN: ${{ secrets.REDDIT_REFRESH_TOKEN }}
+      REDDIT_USER_AGENT: ${{ vars.REDDIT_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate Reddit export
+        run: python3 scripts/reddit_export.py
+      - name: Sync to r/GlInet wiki
+        if: ${{ env.REDDIT_CLIENT_ID != '' }}
+        run: python3 scripts/reddit_sync.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Note skipped sync
+        if: ${{ env.REDDIT_CLIENT_ID == '' }}
+        run: echo "Reddit secrets not configured — skipping sync (see CONTRIBUTING.md)."
