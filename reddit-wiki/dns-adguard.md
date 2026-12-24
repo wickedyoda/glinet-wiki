@@ -95,9 +95,9 @@ Forum threads on DNS and AdGuard Home include:
 
 ## Related pages
 
-- [Internet and WAN](https://www.reddit.com/r/GlInet/wiki/internet-wan)
-- [Wi-Fi and Wireless](https://www.reddit.com/r/GlInet/wiki/wifi)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
+- [Internet and WAN](https://www.reddit.com/r/GlInet/wiki/index/internet-wan)
+- [Wi-Fi and Wireless](https://www.reddit.com/r/GlInet/wiki/index/wifi)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

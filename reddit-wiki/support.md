@@ -110,8 +110,8 @@ _Recent community threads · updated 2026-12-16 20:47 UTC_
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
-- [Advanced](https://www.reddit.com/r/GlInet/wiki/advanced)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
+- [Advanced](https://www.reddit.com/r/GlInet/wiki/index/advanced)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

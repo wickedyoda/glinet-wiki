@@ -1,6 +1,6 @@
 # Network Storage
 
-Network storage turns a USB drive or MicroSD(TF) card attached to a GL.iNet router into a shared drive that Wi-Fi clients can reach. The documented sharing methods are Samba, WebDAV and DLNA, and NTFS, FAT32 and EXT4 are supported formats ([Network Storage](https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/)). Routers with 32 MB of flash or less do not support network storage. This page covers the official sharing and access workflows, the related USB and power settings, and the storage problems users most often report. For fixes beyond what is here, see [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting).
+Network storage turns a USB drive or MicroSD(TF) card attached to a GL.iNet router into a shared drive that Wi-Fi clients can reach. The documented sharing methods are Samba, WebDAV and DLNA, and NTFS, FAT32 and EXT4 are supported formats ([Network Storage](https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/)). Routers with 32 MB of flash or less do not support network storage. This page covers the official sharing and access workflows, the related USB and power settings, and the storage problems users most often report. For fixes beyond what is here, see [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting).
 
 ## Before you start
 
@@ -95,8 +95,8 @@ Titles only; see the threads for details.
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
-- [Advanced](https://www.reddit.com/r/GlInet/wiki/advanced)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
+- [Advanced](https://www.reddit.com/r/GlInet/wiki/index/advanced)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

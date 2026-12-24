@@ -92,11 +92,11 @@ Each item corresponds to a documented setting or page linked above.
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/getting-started)
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/vpn)
-- [DNS & AdGuard](https://www.reddit.com/r/GlInet/wiki/dns-adguard)
-- [Advanced & LuCI](https://www.reddit.com/r/GlInet/wiki/advanced)
-- [Firmware updates & recovery](https://www.reddit.com/r/GlInet/wiki/firmware)
+- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/getting-started)
+- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/vpn)
+- [DNS & AdGuard](https://www.reddit.com/r/GlInet/wiki/index/dns-adguard)
+- [Advanced & LuCI](https://www.reddit.com/r/GlInet/wiki/index/advanced)
+- [Firmware updates & recovery](https://www.reddit.com/r/GlInet/wiki/index/firmware)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

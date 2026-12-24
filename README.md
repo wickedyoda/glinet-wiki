@@ -4,6 +4,16 @@ A community reference for GL.iNet routers, written for readers of [r/GlInet](htt
 
 <div class="tip">Unofficial community project — not affiliated with or endorsed by GL.iNet. Product names and firmware details are those of their respective owners and change over time; always confirm the current behaviour in the official docs linked on each page.</div>
 
+## Subreddit wiki pages
+
+Existing pages on this wiki:
+
+- [Helpful links](https://www.reddit.com/r/GlInet/wiki/index/helpful-links)
+- [GL.iNet social media](https://www.reddit.com/r/GlInet/wiki/index/glinet_social_media)
+- [Asking for help](https://www.reddit.com/r/GlInet/wiki/index/kb/asking_for_help)
+
+The topic pages below live alongside them under `index/<page>` on the wiki.
+
 ## Start here
 
 - **[Getting started](pages/getting-started.md)** — first-time setup, the admin panel, the GL.iNet app, and the interface tour.

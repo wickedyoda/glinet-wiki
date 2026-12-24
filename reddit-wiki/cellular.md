@@ -1,6 +1,6 @@
 # Cellular
 
-GL.iNet's cellular range runs from single-SIM travel routers to the 5G dual-SIM Spitz AX (GL-X3000), and many non-cellular routers take a USB modem. This page covers SIM and eSIM setup, SMS, antennas, module firmware and documented carrier issues; for the line-up see [Models](https://www.reddit.com/r/GlInet/wiki/models).
+GL.iNet's cellular range runs from single-SIM travel routers to the 5G dual-SIM Spitz AX (GL-X3000), and many non-cellular routers take a USB modem. This page covers SIM and eSIM setup, SMS, antennas, module firmware and documented carrier issues; for the line-up see [Models](https://www.reddit.com/r/GlInet/wiki/index/models).
 
 ## Cellular setup is documented per firmware version
 
@@ -93,10 +93,10 @@ Forum threads (titles only): [Constantly Loosing Cellular Connection on Spitz x3
 
 ## Related pages
 
-- [Models](https://www.reddit.com/r/GlInet/wiki/models) — router line-up.
-- [Internet & WAN](https://www.reddit.com/r/GlInet/wiki/internet-wan) — Multi-WAN, failover and tethering.
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/vpn) — running VPN over a cellular link.
-- [Support & community](https://www.reddit.com/r/GlInet/wiki/support) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Models](https://www.reddit.com/r/GlInet/wiki/index/models) — router line-up.
+- [Internet & WAN](https://www.reddit.com/r/GlInet/wiki/index/internet-wan) — Multi-WAN, failover and tethering.
+- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/vpn) — running VPN over a cellular link.
+- [Support & community](https://www.reddit.com/r/GlInet/wiki/index/support) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
 

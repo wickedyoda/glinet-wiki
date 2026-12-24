@@ -60,5 +60,5 @@ Wiki text is available under [CC BY-SA 4.0](https://creativecommons.org/licenses
 ## Related pages
 
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
-- [FAQ](https://www.reddit.com/r/GlInet/wiki/faq)
-- [Support & community](https://www.reddit.com/r/GlInet/wiki/support)
+- [FAQ](https://www.reddit.com/r/GlInet/wiki/index/faq)
+- [Support & community](https://www.reddit.com/r/GlInet/wiki/index/support)
