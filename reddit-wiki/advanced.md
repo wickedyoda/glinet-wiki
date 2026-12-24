@@ -77,8 +77,8 @@ Titles only.
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
-- [Security](https://www.reddit.com/r/GlInet/wiki/security)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
+- [Security](https://www.reddit.com/r/GlInet/wiki/index/security)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

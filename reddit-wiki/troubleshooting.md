@@ -77,9 +77,9 @@ The official interface guide includes a [Log](https://docs.gl-inet.com/router/en
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/getting-started)
-- [Firmware](https://www.reddit.com/r/GlInet/wiki/firmware)
-- [Models](https://www.reddit.com/r/GlInet/wiki/models)
+- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/getting-started)
+- [Firmware](https://www.reddit.com/r/GlInet/wiki/index/firmware)
+- [Models](https://www.reddit.com/r/GlInet/wiki/index/models)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

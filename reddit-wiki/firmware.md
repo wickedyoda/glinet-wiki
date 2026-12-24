@@ -112,9 +112,9 @@ Reports from users on r/GlInet, not official documentation:
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/getting-started)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
-- [Models](https://www.reddit.com/r/GlInet/wiki/models)
+- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/getting-started)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
+- [Models](https://www.reddit.com/r/GlInet/wiki/index/models)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources

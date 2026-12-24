@@ -228,7 +228,7 @@ def cmd_verify(args) -> int:
         for name in expected:
             if name == "index.md":
                 continue
-            if f"/wiki/{name[:-3]}" not in idx_text:
+            if f"/wiki/index/{name[:-3]}" not in idx_text and f"/wiki/{name[:-3]}" not in idx_text:
                 problems.append(f"reddit-wiki/index.md: does not link {name[:-3]}")
 
     # README must link every topic page

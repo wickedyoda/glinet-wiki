@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC_PAGES = ROOT / "pages"
 OUT = ROOT / "reddit-wiki"
 WIKI_URL = "https://www.reddit.com/r/GlInet/wiki/"
+WIKI_INDEX = WIKI_URL + "index"
+WIKI_PAGES = WIKI_INDEX + "/"
 
 REL_LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)#\s]+\.md)(#[^)\s]*)?\)")
 HTML_COMMENT_RE = re.compile(r"<!--.*?-->\n?", re.S)
@@ -42,10 +44,9 @@ def convert(text: str) -> str:
     def relink(m):
         label, target, anchor = m.group(1), m.group(2), m.group(3) or ""
         if target.startswith("../") and target.endswith("README.md"):
-            slug = "index"
-        else:
-            slug = target.rsplit("/", 1)[-1][:-3]
-        return f"[{label}]({WIKI_URL}{slug}{anchor})"
+            return f"[{label}]({WIKI_INDEX}{anchor})"
+        slug = target.rsplit("/", 1)[-1][:-3]
+        return f"[{label}]({WIKI_PAGES}{slug}{anchor})"
 
     text = REL_LINK_RE.sub(relink, text)
     # collapse stray blank runs
@@ -74,11 +75,15 @@ The subreddit wiki lives at https://www.reddit.com/r/GlInet/wiki/
 
 1. As a moderator with `wiki` permissions open
    **https://www.reddit.com/r/GlInet/wiki/create**.
-2. Create a page for each file, using the file name without `.md` as the page
-   slug (e.g. `getting-started.md` -> page `getting-started`), and paste the
-   file content in the **Markdown** editor (not the Fancy Pants editor).
-3. Start with `index` — it is the landing page every other page links back to.
-4. Every page also carries fixed `https://www.reddit.com/r/GlInet/wiki/<slug>`
+2. Create a page for each file under `index/`, using the file name without
+   `.md` as the page name (e.g. `getting-started.md` -> page
+   `index/getting-started`), and paste the file content in the **Markdown**
+   editor (not the Fancy Pants editor). `index.md` is the existing landing
+   page `index` itself.
+3. The index page links to the existing wiki pages (`index/helpful-links`,
+   `index/glinet_social_media`, `index/kb/asking_for_help`) as well as to the
+   topic pages, so keep those links when editing it.
+4. Every page carries fixed `https://www.reddit.com/r/GlInet/wiki/index/<slug>`
    links, so the pages can be created in any order.
 
 ## Slug map
@@ -113,7 +118,7 @@ def main(argv=None):
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8")
     smap = "\n".join(
-        f"- `{name}` -> https://www.reddit.com/r/GlInet/wiki/{name[:-3]}"
+        f"- `{name}` -> {WIKI_INDEX}" if name == "index.md" else f"- `{name}` -> {WIKI_PAGES}{name[:-3]}"
         for name in sorted(files)
     )
     (OUT / "README.md").write_text(

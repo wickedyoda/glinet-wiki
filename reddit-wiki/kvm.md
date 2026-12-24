@@ -59,10 +59,10 @@ The r/GlInet evidence for KVM is thin — three posts, mostly about reaching PiK
 
 ## Related pages
 
-- [Models](https://www.reddit.com/r/GlInet/wiki/models) — where KVM fits in the product line-up.
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/vpn) — WireGuard and Tailscale, also offered for KVM remote access.
-- [Advanced & LuCI](https://www.reddit.com/r/GlInet/wiki/advanced) — SSH and power-user access.
-- [Support & community](https://www.reddit.com/r/GlInet/wiki/support) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Models](https://www.reddit.com/r/GlInet/wiki/index/models) — where KVM fits in the product line-up.
+- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/vpn) — WireGuard and Tailscale, also offered for KVM remote access.
+- [Advanced & LuCI](https://www.reddit.com/r/GlInet/wiki/index/advanced) — SSH and power-user access.
+- [Support & community](https://www.reddit.com/r/GlInet/wiki/index/support) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
 

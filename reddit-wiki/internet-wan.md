@@ -105,9 +105,9 @@ Forum threads on these subjects include:
 
 ## Related pages
 
-- [Wi-Fi and Wireless](https://www.reddit.com/r/GlInet/wiki/wifi)
-- [DNS and AdGuard Home](https://www.reddit.com/r/GlInet/wiki/dns-adguard)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/troubleshooting)
+- [Wi-Fi and Wireless](https://www.reddit.com/r/GlInet/wiki/index/wifi)
+- [DNS and AdGuard Home](https://www.reddit.com/r/GlInet/wiki/index/dns-adguard)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
