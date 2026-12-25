@@ -65,3 +65,15 @@ Corrections, updates and new pages are welcome. Open an issue or a pull request 
 ## Licence
 
 Wiki text is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Quoted or paraphrased passages from GL.iNet documentation remain the property of GL.iNet.
+
+
+## Checked + containerised
+
+Pushes to `main` run `Validate wiki`, `gitleaks`, `CodeQL` and `Scorecard`; when
+every check on the commit has passed, CI builds the Docker image (docsify over
+nginx), scans it with Trivy and publishes it:
+
+```bash
+docker run --rm -p 8080:80 ghcr.io/wickedyoda/glinet-wiki:latest
+# http://localhost:8080
+```
