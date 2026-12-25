@@ -96,12 +96,12 @@ The FAQ [Why is my VPN speed slower than expected?](https://docs.gl-inet.com/rou
 - [Access a WireGuard client's LAN from the server](https://docs.gl-inet.com/router/en/4/tutorials/wireguard_server_access_to_client_lan_side/): same pattern, with the tunnel IP read from the **Profiles** tab.
 - [Securing RDP with WireGuard](https://docs.gl-inet.com/router/en/4/tutorials/secure_rdp_with_wireguard/) avoids exposing RDP by port forwarding, and [Build your own WireGuard home server with two GL.iNet routers](https://docs.gl-inet.com/router/en/4/tutorials/build_your_own_wireguard_home_server_with_two_glinet_routers/) covers the two-router setup.
 
-## What users on r/GlInet report
+## What users on r/glinet report
 
 - A Beryl AX traveller reported quick setup and easy NordVPN configuration; Slate AX was the usual alternative in travel-VPN threads.
 - A Flint 2 review reported WireGuard speeds of about 920 Mbps down and 940 Mbps up on a client.
-- [WireGuard DNS not being used?](https://www.reddit.com/r/GlInet/comments/171z7ux/wireguard_dns_not_being_used/) and [Wireguard does not use specified DNS](https://www.reddit.com/r/GlInet/comments/1ang9cg/wireguard_does_not_use_specified_dns_weird/) report clients using local DNS even when the server's DNS is advertised.
-- [Has anyone gotten Tailscale exit nodes to work on their Beryl AX?](https://www.reddit.com/r/GlInet/comments/17abw21/has_anyone_gotten_tailscale_exit_nodes_to_work_on/) describes the router using the exit node while its clients do not.
+- [WireGuard DNS not being used?](https://www.reddit.com/r/glinet/comments/171z7ux/wireguard_dns_not_being_used/) and [Wireguard does not use specified DNS](https://www.reddit.com/r/glinet/comments/1ang9cg/wireguard_does_not_use_specified_dns_weird/) report clients using local DNS even when the server's DNS is advertised.
+- [Has anyone gotten Tailscale exit nodes to work on their Beryl AX?](https://www.reddit.com/r/glinet/comments/17abw21/has_anyone_gotten_tailscale_exit_nodes_to_work_on/) describes the router using the exit node while its clients do not.
 Forum threads (titles only): [\[Feature request\] Replace Wireguard with AmneziaWG](https://forum.gl-inet.com/t/feature-request-replace-wireguard-with-amneziawg/44783), [VPN from Iran - blocked access](https://forum.gl-inet.com/t/vpn-from-iran-blocked-access/37769), [Tailscale cannot reach subnets on other devices](https://forum.gl-inet.com/t/tailscale-cannot-reach-subnets-on-other-devices/27063).
 
 ## Related pages
@@ -124,4 +124,4 @@ Forum threads (titles only): [\[Feature request\] Replace Wireguard with Amnezia
 - [OpenVPN DCO](https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/)
 - [Why is my VPN speed slower than expected?](https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/)
 - [How to access OpenVPN client LAN side from Server](https://docs.gl-inet.com/router/en/4/tutorials/openvpn_server_access_client_lan_side/)
-- [WireGuard DNS not being used? (r/GlInet)](https://www.reddit.com/r/GlInet/comments/171z7ux/wireguard_dns_not_being_used/)
+- [WireGuard DNS not being used? (r/glinet)](https://www.reddit.com/r/glinet/comments/171z7ux/wireguard_dns_not_being_used/)

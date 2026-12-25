@@ -73,12 +73,12 @@ The tutorial also offers an SSH alternative that forces AdGuard Home queries thr
 
 ## Community reports
 
-Users on r/GlInet report DNS-related VPN problems:
+Users on r/glinet report DNS-related VPN problems:
 
-- A Slate connected as a WireGuard client where all devices used local DNS instead of the DNS provided by the WireGuard server. [Post](https://www.reddit.com/r/GlInet/comments/171z7ux/wireguard_dns_not_being_used/)
-- An MT3000 on v4.6.0-op24 not resolving internal names through a custom AdGuard DNS server over OpenVPN. [Post](https://www.reddit.com/r/GlInet/comments/1e4rr5d/mt3000_not_using_dns_servers_from_openvpn/)
-- A Slate in access point mode continuously contacting 1.1.1.1 even though DNS was set elsewhere. [Post](https://www.reddit.com/r/GlInet/comments/1bfbw2l/slate_hammering_cloudflare_which_is_not_my_dns/)
-- An AX1800 becoming unreachable after enabling WireGuard and AdGuard at the same time. [Post](https://www.reddit.com/r/GlInet/comments/xina88/ax1800_wireguard_adguard_undiscoverable_wifi/)
+- A Slate connected as a WireGuard client where all devices used local DNS instead of the DNS provided by the WireGuard server. [Post](https://www.reddit.com/r/glinet/comments/171z7ux/wireguard_dns_not_being_used/)
+- An MT3000 on v4.6.0-op24 not resolving internal names through a custom AdGuard DNS server over OpenVPN. [Post](https://www.reddit.com/r/glinet/comments/1e4rr5d/mt3000_not_using_dns_servers_from_openvpn/)
+- A Slate in access point mode continuously contacting 1.1.1.1 even though DNS was set elsewhere. [Post](https://www.reddit.com/r/glinet/comments/1bfbw2l/slate_hammering_cloudflare_which_is_not_my_dns/)
+- An AX1800 becoming unreachable after enabling WireGuard and AdGuard at the same time. [Post](https://www.reddit.com/r/glinet/comments/xina88/ax1800_wireguard_adguard_undiscoverable_wifi/)
 
 Forum threads on DNS and AdGuard Home include:
 

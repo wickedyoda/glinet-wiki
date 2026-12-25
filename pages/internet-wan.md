@@ -94,10 +94,10 @@ A public IP address is needed to host a website, run a VPN server or expose onli
 
 ## Community questions
 
-Users on r/GlInet report recurring issues around these settings:
+Users on r/glinet report recurring issues around these settings:
 
-- Repeater mode finding SSIDs only when 2.4 GHz was selected on Beryl AX (GL-MT3000). [Post](https://www.reddit.com/r/GlInet/comments/1axvgdm/disappointed_with_beryl_ax/)
-- Multi-WAN failover switching to a SIM when the home connection dropped but not switching back to the repeater (GL-X3000). [Post](https://www.reddit.com/r/GlInet/comments/19ayqnn/autoswitching_networks_in_glx3000_switches_from/)
+- Repeater mode finding SSIDs only when 2.4 GHz was selected on Beryl AX (GL-MT3000). [Post](https://www.reddit.com/r/glinet/comments/1axvgdm/disappointed_with_beryl_ax/)
+- Multi-WAN failover switching to a SIM when the home connection dropped but not switching back to the repeater (GL-X3000). [Post](https://www.reddit.com/r/glinet/comments/19ayqnn/autoswitching_networks_in_glx3000_switches_from/)
 
 Forum threads on these subjects include:
 

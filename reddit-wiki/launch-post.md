@@ -1,4 +1,4 @@
-I built a sourced wiki for r/GlInet from the subreddit, the forum and the official docs — feedback welcome
+I built a sourced wiki for r/glinet from the subreddit, the forum and the official docs — feedback welcome
 
 Hi everyone — I've put together a community wiki for this subreddit, and I'd like your help making it right.
 
@@ -9,7 +9,7 @@ Hi everyone — I've put together a community wiki for this subreddit, and I'd l
 A reference for GL.iNet owners, built from three sources side by side:
 
 - **Official GL.iNet docs** — 627 English pages (Router Docs 4, Router Docs 3 and the KVM docs) — treated as the authoritative source.
-- **r/GlInet posts** — 2,200 posts from the subreddit's first four years (Sept 2020 – Jul 2024), used for what people actually ask and report.
+- **r/glinet posts** — 2,200 posts from the subreddit's first four years (Sept 2020 – Jul 2024), used for what people actually ask and report.
 - **forum.gl-inet.com** — 20,910 topic titles with dates and engagement, linked as pointers to the relevant discussions.
 
 Every page ends with the links it was built from. Official statements link to the docs page; community reports are labelled as such and linked to the post; forum links are titles only, not summaries.

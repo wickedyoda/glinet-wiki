@@ -47,7 +47,7 @@ Common-failure FAQs cover no HDMI signal, a blank remote screen, no audio, curso
 
 ## Community threads
 
-The r/GlInet evidence for KVM is thin — three posts, mostly about reaching PiKVM devices over WireGuard rather than Comet units — while the forum has many more Comet threads (titles only below).
+The r/glinet evidence for KVM is thin — three posts, mostly about reaching PiKVM devices over WireGuard rather than Comet units — while the forum has many more Comet threads (titles only below).
 
 - [Organizations Detecting GLKVM Devices](https://forum.gl-inet.com/t/organizations-detecting-glkvm-devices/61596)
 - [Comet - SSL Certificate](https://forum.gl-inet.com/t/comet-ssl-certificate/61671)
@@ -77,4 +77,4 @@ The r/GlInet evidence for KVM is thin — three posts, mostly about reaching PiK
 - [Quick FAQs about GL.iNet KVM](https://docs.gl-inet.com/kvm/en/faq/quick_faqs_about_glinet_kvm/)
 - [How to install an OS on the controlled computer remotely using Virtual Media](https://docs.gl-inet.com/kvm/en/tutorials/how_to_install_os_remotely/)
 - [Firmware v1.10](https://docs.gl-inet.com/kvm/en/features_update/firmware_v1.10/)
-- [How to access Tinypilot/PiKVM on the WireGuard VPN (r/GlInet)](https://www.reddit.com/r/GlInet/comments/16gpzhk/how_fo_i_access_my_tinypilot_or_pikvm_on_the/)
+- [How to access Tinypilot/PiKVM on the WireGuard VPN (r/glinet)](https://www.reddit.com/r/glinet/comments/16gpzhk/how_fo_i_access_my_tinypilot_or_pikvm_on_the/)

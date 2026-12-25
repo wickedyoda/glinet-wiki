@@ -1,6 +1,6 @@
 # Cellular
 
-GL.iNet's cellular range runs from single-SIM travel routers to the 5G dual-SIM Spitz AX (GL-X3000), and many non-cellular routers take a USB modem. This page covers SIM and eSIM setup, SMS, antennas, module firmware and documented carrier issues; for the line-up see [Models](https://www.reddit.com/r/GlInet/wiki/index/pages/models).
+GL.iNet's cellular range runs from single-SIM travel routers to the 5G dual-SIM Spitz AX (GL-X3000), and many non-cellular routers take a USB modem. This page covers SIM and eSIM setup, SMS, antennas, module firmware and documented carrier issues; for the line-up see [Models](https://www.reddit.com/r/glinet/wiki/index/pages/models).
 
 ## Cellular setup is documented per firmware version
 
@@ -83,20 +83,20 @@ A [problem notification](https://docs.gl-inet.com/router/en/4/faq/problem_notifi
 
 The [RV guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_set_up_and_use_spitz_ax_gl-x3000_in_your_recreational_vehicle/) says to prepare SIM cards or a USB cable for tethering, an APN from the operator, optionally a roof antenna, and a Starlink subscription for areas without coverage. Place the router centrally and unobstructed within a metre of power, with the supplied adhesive pad or wall mounts. For a roof antenna it suggests MobileMark's LTMG942; other brands need four cellular antennas covering 600 MHz – 6 GHz plus two Wi-Fi antennas covering 2.4–2.5 GHz and 5.15–5.84 GHz. A 7-in-1 antenna works but only six leads connect, the DIV/GNSS port carries GPS (command line, not a map), and the RF cable should stay short.
 
-## What users on r/GlInet report
+## What users on r/glinet report
 
 - A Spitz AX owner on T-Mobile Home Internet in Texas described moving a SIM from a home hotspot and updating the IMEI, reaching about 200 Mbps down and 5–10 Mbps up.
 - TTL threads appear, including `iptables` rules on a Mudi E750 (firmware 3.217); these are community workarounds, not GL.iNet features.
-- [GL-X3000 Cellular Flapping](https://www.reddit.com/r/GlInet/comments/1cwfkri/glx3000_cellular_flapping/) reports a modem repeatedly losing and re-acquiring signal on a Greek carrier, with good signal readings and about 50% ping loss.
+- [GL-X3000 Cellular Flapping](https://www.reddit.com/r/glinet/comments/1cwfkri/glx3000_cellular_flapping/) reports a modem repeatedly losing and re-acquiring signal on a Greek carrier, with good signal readings and about 50% ping loss.
 
 Forum threads (titles only): [Constantly Loosing Cellular Connection on Spitz x3000](https://forum.gl-inet.com/t/constantly-loosing-cellular-connection-on-spitz-x3000/40793), [Is eSIM currently supported on Mudi or any other router?](https://forum.gl-inet.com/t/is-esim-currently-supported-on-mudi-or-any-other-router/31197), [GL-MT3000 using ZTE F50 5G USB wingle](https://forum.gl-inet.com/t/gl-mt3000-using-zte-f50-5g-usb-wingle/34161).
 
 ## Related pages
 
-- [Models](https://www.reddit.com/r/GlInet/wiki/index/pages/models) — router line-up.
-- [Internet & WAN](https://www.reddit.com/r/GlInet/wiki/index/pages/internet-wan) — Multi-WAN, failover and tethering.
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/pages/vpn) — running VPN over a cellular link.
-- [Support & community](https://www.reddit.com/r/GlInet/wiki/index/pages/support) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Models](https://www.reddit.com/r/glinet/wiki/index/pages/models) — router line-up.
+- [Internet & WAN](https://www.reddit.com/r/glinet/wiki/index/pages/internet-wan) — Multi-WAN, failover and tethering.
+- [VPN & remote access](https://www.reddit.com/r/glinet/wiki/index/pages/vpn) — running VPN over a cellular link.
+- [Support & community](https://www.reddit.com/r/glinet/wiki/index/pages/support) and [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

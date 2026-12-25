@@ -1,12 +1,12 @@
 # Support and Bug Reports
 
-There are two routes to help with a GL.iNet router: the community, on r/GlInet and forum.gl-inet.com, and the official GL.iNet support channels documented on the docs site. This page describes both, what the official remote-support processes involve, which logs to collect, and how to report a problem so someone can act on it.
+There are two routes to help with a GL.iNet router: the community, on r/glinet and forum.gl-inet.com, and the official GL.iNet support channels documented on the docs site. This page describes both, what the official remote-support processes involve, which logs to collect, and how to report a problem so someone can act on it.
 
 ## Community places to ask
 
-### r/GlInet
+### r/glinet
 
-The subreddit is a community forum with volunteer moderators. A moderator welcome post from 2023 states that the official GL.iNet account was offered moderator rights on the subreddit but declined, saying the company had its own forum and would not be active on Reddit; the same post mentions a Discord server and a GitHub organisation with firmware forks and image builders ([Welcome everyone](https://www.reddit.com/r/GlInet/comments/16gvs5y/welcome_everyone/)). Posts are tagged with flairs such as "Questions/Support" and "Discussion", and questions range from configuration problems to purchasing advice. Users on r/GlInet also raise support-experience complaints there; one post reports having emailed support ten times without an answer about a Slate Plus that would not connect ([Please help](https://www.reddit.com/r/GlInet/comments/16f4jhz/please_help/)), and another raises a delivery problem with a pre-ordered Flint 2 ([Can anyone help with infuriating situation?](https://www.reddit.com/r/GlInet/comments/18tqgzx/can_anyone_help_with_infuriating_situation/)). These are community accounts, not official statements.
+The subreddit is a community forum with volunteer moderators. A moderator welcome post from 2023 states that the official GL.iNet account was offered moderator rights on the subreddit but declined, saying the company had its own forum and would not be active on Reddit; the same post mentions a Discord server and a GitHub organisation with firmware forks and image builders ([Welcome everyone](https://www.reddit.com/r/glinet/comments/16gvs5y/welcome_everyone/)). Posts are tagged with flairs such as "Questions/Support" and "Discussion", and questions range from configuration problems to purchasing advice. Users on r/glinet also raise support-experience complaints there; one post reports having emailed support ten times without an answer about a Slate Plus that would not connect ([Please help](https://www.reddit.com/r/glinet/comments/16f4jhz/please_help/)), and another raises a delivery problem with a pre-ordered Flint 2 ([Can anyone help with infuriating situation?](https://www.reddit.com/r/glinet/comments/18tqgzx/can_anyone_help_with_infuriating_situation/)). These are community accounts, not official statements.
 
 ### forum.gl-inet.com
 
@@ -93,26 +93,26 @@ Official GL.iNet documentation on warranty or returns is not covered in this wik
 
 ## Recent community threads
 
-Threads from the last 30 days on r/GlInet and forum.gl-inet.com whose titles match wiki topics. Regenerate with `python3 scripts/wiki.py update --write`.
+Threads from the last 30 days on r/glinet and forum.gl-inet.com whose titles match wiki topics. Regenerate with `python3 scripts/wiki.py update --write`.
 
 _Recent community threads · updated 2026-12-16 20:47 UTC_
 
-- 2026-12-16 — [Cell Guard: fake cell tower alerts on the Mudi 7 (GL-E5800) screen, powered by EFF's rayhunter](https://www.reddit.com/r/GlInet/comments/1ylz6c9/cell_guard_fake_cell_tower_alerts_on_the_mudi_7/) — r/GlInet, 5 comments
-- 2026-12-16 — [luci country changed option removed](https://www.reddit.com/r/GlInet/comments/1ymcavn/luci_country_changed_option_removed/) — r/GlInet, 2 comments
-- 2026-12-16 — [Comet PoE: Any impact on high refresh rate displays when permanently connected? Can HDMI detection be remotely disabled?](https://www.reddit.com/r/GlInet/comments/1ymf8mf/comet_poe_any_impact_on_high_refresh_rate/) — r/GlInet, 1 comments
+- 2026-12-16 — [Cell Guard: fake cell tower alerts on the Mudi 7 (GL-E5800) screen, powered by EFF's rayhunter](https://www.reddit.com/r/glinet/comments/1ylz6c9/cell_guard_fake_cell_tower_alerts_on_the_mudi_7/) — r/glinet, 5 comments
+- 2026-12-16 — [luci country changed option removed](https://www.reddit.com/r/glinet/comments/1ymcavn/luci_country_changed_option_removed/) — r/glinet, 2 comments
+- 2026-12-16 — [Comet PoE: Any impact on high refresh rate displays when permanently connected? Can HDMI detection be remotely disabled?](https://www.reddit.com/r/glinet/comments/1ymf8mf/comet_poe_any_impact_on_high_refresh_rate/) — r/glinet, 1 comments
 - 2026-12-16 — [(Bug) GL-MT3000 repeater mode: routed traffic received on apcli0 is silently dropped](https://forum.gl-inet.com/t/bug-gl-mt3000-repeater-mode-routed-traffic-received-on-apcli0-is-silently-dropped/73981) — forum, 1 posts
 - 2026-12-16 — [Slate 7 (3600 model) Multiple Issues (even before Firmware Update)](https://forum.gl-inet.com/t/slate-7-3600-model-multiple-issues-even-before-firmware-update/73978) — forum, 1 posts
 - 2026-12-16 — [Early GL-X3000 (Spitz AX) with March 2023 U-Boot and rootfs panic — how to verify the hardware revision?](https://forum.gl-inet.com/t/early-gl-x3000-spitz-ax-with-march-2023-u-boot-and-rootfs-panic-how-to-verify-the-hardware-revision/73974) — forum, 1 posts
 - 2026-12-16 — [Flint 3, IPv6 issue with Android phone](https://forum.gl-inet.com/t/flint-3-ipv6-issue-with-android-phone/73973) — forum, 1 posts
 - 2026-12-16 — [AX1300 ON MSC with firmware ver 4.5.25](https://forum.gl-inet.com/t/ax1300-on-msc-with-firmware-ver-4-5-25/73970) — forum, 1 posts
-- 2026-12-15 — [Doom on the Mudi 7](https://www.reddit.com/r/GlInet/comments/1ylmlzw/doom_on_the_mudi_7/) — r/GlInet, 5 comments
-- 2026-12-15 — [Unifi Remote KVM vs Comet PoE KVM. Thoughts on platforms? Security?](https://www.reddit.com/r/GlInet/comments/1ylkmql/unifi_remote_kvm_vs_comet_poe_kvm_thoughts_on/) — r/GlInet, 20 comments
+- 2026-12-15 — [Doom on the Mudi 7](https://www.reddit.com/r/glinet/comments/1ylmlzw/doom_on_the_mudi_7/) — r/glinet, 5 comments
+- 2026-12-15 — [Unifi Remote KVM vs Comet PoE KVM. Thoughts on platforms? Security?](https://www.reddit.com/r/glinet/comments/1ylkmql/unifi_remote_kvm_vs_comet_poe_kvm_thoughts_on/) — r/glinet, 20 comments
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
-- [Advanced](https://www.reddit.com/r/GlInet/wiki/index/pages/advanced)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting)
+- [Advanced](https://www.reddit.com/r/glinet/wiki/index/pages/advanced)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

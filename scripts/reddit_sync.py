@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync the reddit-wiki/ export to the r/GlInet subreddit wiki.
+"""Sync the reddit-wiki/ export to the r/glinet subreddit wiki.
 
 Uses Reddit's OAuth API with a script app belonging to a moderator who has
 wiki permissions. Reads credentials from the environment:
@@ -8,7 +8,7 @@ wiki permissions. Reads credentials from the environment:
     REDDIT_CLIENT_SECRET
     REDDIT_REFRESH_TOKEN
     REDDIT_USER_AGENT   (optional; default names this tool)
-    REDDIT_SUBREDDIT    (optional; default GlInet)
+    REDDIT_SUBREDDIT    (optional; default glinet)
 
 The page mapping matches the existing wiki layout:
     index.md        -> page "index"
@@ -94,12 +94,12 @@ def api(token: str, ua: str, method: str, path: str, form: dict | None = None):
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="Sync reddit-wiki/ to the r/GlInet wiki")
+    ap = argparse.ArgumentParser(description="Sync reddit-wiki/ to the r/glinet wiki")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--page", help="sync only this wiki page name (e.g. index or index/vpn)")
     args = ap.parse_args(argv)
 
-    sub = os.environ.get("REDDIT_SUBREDDIT", "GlInet")
+    sub = os.environ.get("REDDIT_SUBREDDIT", "glinet")
     files = sorted(p for p in EXPORT.glob("*.md") if p.name not in SKIP)
     if not files:
         raise SystemExit(f"no export files found in {EXPORT}")

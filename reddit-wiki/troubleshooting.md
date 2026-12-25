@@ -69,7 +69,7 @@ See [How to repair network or factory reset?](https://docs.gl-inet.com/router/en
 
 ## Captive portals
 
-Gl.iNet publishes a dedicated guide for connecting to public hotspots with a captive portal: [Connect a GL.iNet router to public hotspots with a Captive Portal](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/). Users on r/GlInet report a hotel portal page that would not load until Block Non-VPN traffic was switched off, and a later firmware update that fixed their captive-portal problem: [New BerylAX update for captive portals](https://www.reddit.com/r/GlInet/comments/1dnxsgm/new_berylax_update_for_captive_portals/).
+Gl.iNet publishes a dedicated guide for connecting to public hotspots with a captive portal: [Connect a GL.iNet router to public hotspots with a Captive Portal](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/). Users on r/glinet report a hotel portal page that would not load until Block Non-VPN traffic was switched off, and a later firmware update that fixed their captive-portal problem: [New BerylAX update for captive portals](https://www.reddit.com/r/glinet/comments/1dnxsgm/new_berylax_update_for_captive_portals/).
 
 ## Logs and support
 
@@ -77,10 +77,10 @@ The official interface guide includes a [Log](https://docs.gl-inet.com/router/en
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/pages/getting-started)
-- [Firmware](https://www.reddit.com/r/GlInet/wiki/index/pages/firmware)
-- [Models](https://www.reddit.com/r/GlInet/wiki/index/pages/models)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Getting started](https://www.reddit.com/r/glinet/wiki/index/pages/getting-started)
+- [Firmware](https://www.reddit.com/r/glinet/wiki/index/pages/firmware)
+- [Models](https://www.reddit.com/r/glinet/wiki/index/pages/models)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

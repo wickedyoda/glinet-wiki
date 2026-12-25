@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for wanting to improve the GL.iNet & r/GlInet wiki.
+Thanks for wanting to improve the GL.iNet & r/glinet wiki.
 
 ## How to contribute
 
@@ -10,7 +10,7 @@ Thanks for wanting to improve the GL.iNet & r/GlInet wiki.
 ## House rules
 
 - **Cite your source.** Every factual claim should link to an official GL.iNet docs page or a specific community thread (Reddit permalink or forum.gl-inet.com topic). If the docs do not cover something, say so rather than filling the gap.
-- **Keep the source classes distinct.** Official documentation is authoritative. Community posts are labelled as community reports ("users on r/GlInet report…") and linked to the post.
+- **Keep the source classes distinct.** Official documentation is authoritative. Community posts are labelled as community reports ("users on r/glinet report…") and linked to the post.
 - **Match the page structure.** One H1 title, a short intro paragraph, `##` thematic sections, and a `## Sources` list at the end.
 - **Respect version qualifiers.** Firmware UI text changes between releases; if a docs page applies to a firmware range, keep that qualifier in the text.
 - **No secrets.** Do not publish device serial numbers, e-mail addresses, VPN keys, Wi-Fi credentials or other personal data.
@@ -53,7 +53,7 @@ docker run --rm -p 8080:80 ghcr.io/wickedyoda/glinet-wiki:latest
 
 ## Updating the Reddit wiki
 
-The r/GlInet subreddit wiki (`index`, `index/pages/<slug>`) is updated from
+The r/glinet subreddit wiki (`index`, `index/pages/<slug>`) is updated from
 `reddit-wiki/` in this repo — either by the Devvit app (`glinet-tracking`, runs
 hourly plus a moderator menu action) or by the `Sync wiki to Reddit` workflow
 when the Reddit OAuth secrets are configured (see below).
@@ -61,7 +61,7 @@ when the Reddit OAuth secrets are configured (see below).
 ## Reddit wiki export
 
 `reddit-wiki/` holds Reddit-ready copies of every page (flat markdown, links
-rewritten to `https://www.reddit.com/r/GlInet/wiki/<slug>`, docsify markup
+rewritten to `https://www.reddit.com/r/glinet/wiki/<slug>`, docsify markup
 stripped) plus `launch-post.md`. Regenerate after editing pages:
 
 ```bash

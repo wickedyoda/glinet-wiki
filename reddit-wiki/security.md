@@ -63,10 +63,10 @@ The [GL.iNet Account](https://docs.gl-inet.com/router/en/4/interface_guide/gline
 
 The subreddit archive holds security threads that are community discussion rather than documentation:
 
-- A post linking a GL.iNet blog entry on temporary preventive measures relating to BSSID-based location tracking: [Preventive Actions to Safeguard GL.iNet Users from BSSID-Based Location Tracking](https://www.reddit.com/r/GlInet/comments/1d6y7qz/preventive_actions_to_safeguard_glinet_users_from/).
-- A question about [CVE-2024-3661](https://www.reddit.com/r/GlInet/comments/1cm9fd5/affected_by_cve20243661/), quoting a description of DHCP-based route manipulation of VPN traffic.
-- Traveller-focused threads: [GL.iNet GL-A1300 for security and privacy when travelling?](https://www.reddit.com/r/GlInet/comments/18l29jt/glinet_gla1300_for_security_and_privacy_when/) and [Which travel router for at home](https://www.reddit.com/r/GlInet/comments/1ebw5a7/which_travel_router_for_at_home/), the latter about security over shared landlord Wi-Fi.
-- [Is the Flint still a worthy router?](https://www.reddit.com/r/GlInet/comments/1d0gjm7/is_the_flint_still_a_worthy_router/), which cites GoodCloud remote administration as a reason to choose it.
+- A post linking a GL.iNet blog entry on temporary preventive measures relating to BSSID-based location tracking: [Preventive Actions to Safeguard GL.iNet Users from BSSID-Based Location Tracking](https://www.reddit.com/r/glinet/comments/1d6y7qz/preventive_actions_to_safeguard_glinet_users_from/).
+- A question about [CVE-2024-3661](https://www.reddit.com/r/glinet/comments/1cm9fd5/affected_by_cve20243661/), quoting a description of DHCP-based route manipulation of VPN traffic.
+- Traveller-focused threads: [GL.iNet GL-A1300 for security and privacy when travelling?](https://www.reddit.com/r/glinet/comments/18l29jt/glinet_gla1300_for_security_and_privacy_when/) and [Which travel router for at home](https://www.reddit.com/r/glinet/comments/1ebw5a7/which_travel_router_for_at_home/), the latter about security over shared landlord Wi-Fi.
+- [Is the Flint still a worthy router?](https://www.reddit.com/r/glinet/comments/1d0gjm7/is_the_flint_still_a_worthy_router/), which cites GoodCloud remote administration as a reason to choose it.
 
 The forum contributes threads whose titles are recorded here; this page does not summarise their contents and lists them only as pointers:
 
@@ -92,12 +92,12 @@ Each item corresponds to a documented setting or page linked above.
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/pages/getting-started)
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/pages/vpn)
-- [DNS & AdGuard](https://www.reddit.com/r/GlInet/wiki/index/pages/dns-adguard)
-- [Advanced & LuCI](https://www.reddit.com/r/GlInet/wiki/index/pages/advanced)
-- [Firmware updates & recovery](https://www.reddit.com/r/GlInet/wiki/index/pages/firmware)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Getting started](https://www.reddit.com/r/glinet/wiki/index/pages/getting-started)
+- [VPN & remote access](https://www.reddit.com/r/glinet/wiki/index/pages/vpn)
+- [DNS & AdGuard](https://www.reddit.com/r/glinet/wiki/index/pages/dns-adguard)
+- [Advanced & LuCI](https://www.reddit.com/r/glinet/wiki/index/pages/advanced)
+- [Firmware updates & recovery](https://www.reddit.com/r/glinet/wiki/index/pages/firmware)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

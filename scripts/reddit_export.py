@@ -2,7 +2,7 @@
 """Generate Reddit-ready wiki pages from the site pages.
 
 Reddit subreddit wikis are flat markdown pages served at
-https://www.reddit.com/r/GlInet/wiki/<slug>.  This script converts the
+https://www.reddit.com/r/glinet/wiki/<slug>.  This script converts the
 docsify pages in ../pages/*.md (and ../README.md) into
 ../reddit-wiki/*.md, rewriting relative links to Reddit wiki URLs and
 stripping docsify-only markup.
@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC_PAGES = ROOT / "pages"
 OUT = ROOT / "reddit-wiki"
-WIKI_URL = "https://www.reddit.com/r/GlInet/wiki/"
+WIKI_URL = "https://www.reddit.com/r/glinet/wiki/"
 WIKI_INDEX = WIKI_URL + "index"
 WIKI_PAGES = WIKI_INDEX + "/pages/"
 
@@ -69,12 +69,12 @@ INSTRUCTIONS = """# Reddit wiki export
 These files are generated from the site pages by `scripts/reddit_export.py`
 (do not edit by hand — edit `pages/*.md` and regenerate).
 
-## How to push to the r/GlInet wiki
+## How to push to the r/glinet wiki
 
-The subreddit wiki lives at https://www.reddit.com/r/GlInet/wiki/
+The subreddit wiki lives at https://www.reddit.com/r/glinet/wiki/
 
 1. As a moderator with `wiki` permissions open
-   **https://www.reddit.com/r/GlInet/wiki/create**.
+   **https://www.reddit.com/r/glinet/wiki/create**.
 2. Create a page for each topic file under `index/pages/`, using the file name
    without `.md` as the page name (e.g. `getting-started.md` -> page
    `index/pages/getting-started`), and paste the file content in the
@@ -83,7 +83,7 @@ The subreddit wiki lives at https://www.reddit.com/r/GlInet/wiki/
 3. The index page links to the existing wiki pages (`index/helpful-links`,
    `index/glinet_social_media`, `index/kb/asking_for_help`) as well as to the
    topic pages, so keep those links when editing it.
-4. Every page carries fixed `https://www.reddit.com/r/GlInet/wiki/index/pages/<slug>`
+4. Every page carries fixed `https://www.reddit.com/r/glinet/wiki/index/pages/<slug>`
    links, so the pages can be created in any order.
 
 ## Slug map
@@ -92,7 +92,7 @@ The subreddit wiki lives at https://www.reddit.com/r/GlInet/wiki/
 
 ## Launch post
 
-`launch-post.md` holds a ready-to-paste submission for r/GlInet
+`launch-post.md` holds a ready-to-paste submission for r/glinet
 (title on the first line, body below).
 """
 

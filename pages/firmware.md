@@ -103,12 +103,12 @@ Identical models from different batches may use different LED colours or sequenc
 
 ## Community-reported issues
 
-Reports from users on r/GlInet, not official documentation:
+Reports from users on r/glinet, not official documentation:
 
-- Repeater mode failing to see any SSIDs on Beryl AX after updating to v4.5.0, with 2.4 GHz-only scanning working: [Disappointed with Beryl AX](https://www.reddit.com/r/GlInet/comments/1axvgdm/disappointed_with_beryl_ax/).
-- Firmware later than 4.2.2 breaking repeater Wi-Fi scanning on Beryl AX, with the user downgrading back to 4.2.2: [Firmware later than 4.2.2 does not work for my Beryl AX](https://www.reddit.com/r/GlInet/comments/16m4egr/firmware_later_than_422_does_not_work_for_my/).
-- Wi-Fi dropping for distant devices on Flint 2 with 4.5.6: [Wifi keeps dropping on Flint2 with latest 4.5.6 firmware](https://www.reddit.com/r/GlInet/comments/1b8kdls/wifi_keeps_dropping_on_flint2_with_latest_456/).
-- Losing the GL.iNet admin panel at `192.168.8.1` after installing OpenWrt 23.05.3 via sysupgrade, while LuCI remained reachable: [GL-MT3000: Updated firmware to OpenWRT 25.05.3 but can't seem to access the Admin Panel anymore](https://www.reddit.com/r/GlInet/comments/1dey8ea/glmt3000_updated_firmware_to_openwrt_25053_but/).
+- Repeater mode failing to see any SSIDs on Beryl AX after updating to v4.5.0, with 2.4 GHz-only scanning working: [Disappointed with Beryl AX](https://www.reddit.com/r/glinet/comments/1axvgdm/disappointed_with_beryl_ax/).
+- Firmware later than 4.2.2 breaking repeater Wi-Fi scanning on Beryl AX, with the user downgrading back to 4.2.2: [Firmware later than 4.2.2 does not work for my Beryl AX](https://www.reddit.com/r/glinet/comments/16m4egr/firmware_later_than_422_does_not_work_for_my/).
+- Wi-Fi dropping for distant devices on Flint 2 with 4.5.6: [Wifi keeps dropping on Flint2 with latest 4.5.6 firmware](https://www.reddit.com/r/glinet/comments/1b8kdls/wifi_keeps_dropping_on_flint2_with_latest_456/).
+- Losing the GL.iNet admin panel at `192.168.8.1` after installing OpenWrt 23.05.3 via sysupgrade, while LuCI remained reachable: [GL-MT3000: Updated firmware to OpenWRT 25.05.3 but can't seem to access the Admin Panel anymore](https://www.reddit.com/r/glinet/comments/1dey8ea/glmt3000_updated_firmware_to_openwrt_25053_but/).
 
 ## Related pages
 

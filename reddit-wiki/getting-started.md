@@ -70,7 +70,7 @@ ssh root@192.168.8.1
 
 ## Firmware updates
 
-Firmware is updated from **SYSTEM** > **Upgrade**, using either online upgrade or a file downloaded from the GL.iNet download center. The details, including when to keep settings, are on the [Firmware](https://www.reddit.com/r/GlInet/wiki/index/pages/firmware) page.
+Firmware is updated from **SYSTEM** > **Upgrade**, using either online upgrade or a file downloaded from the GL.iNet download center. The details, including when to keep settings, are on the [Firmware](https://www.reddit.com/r/glinet/wiki/index/pages/firmware) page.
 
 ## Factory reset and network repair
 
@@ -89,10 +89,10 @@ A browser warning reading "Your Connection is not Private" during setup is expec
 
 ## Related pages
 
-- [Firmware](https://www.reddit.com/r/GlInet/wiki/index/pages/firmware)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
-- [Models](https://www.reddit.com/r/GlInet/wiki/index/pages/models)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Firmware](https://www.reddit.com/r/glinet/wiki/index/pages/firmware)
+- [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting)
+- [Models](https://www.reddit.com/r/glinet/wiki/index/pages/models)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

@@ -58,12 +58,12 @@ Configuration has moved across releases: the [Subnet](https://docs.gl-inet.com/r
 
 ## Community uses
 
-Users on r/GlInet describe practical tweaks built on these pages. These are community reports, not official guidance:
+Users on r/glinet describe practical tweaks built on these pages. These are community reports, not official guidance:
 
-- One Flint 2 owner switched off Network Acceleration, installed SQM QoS (Piece of Cake) in LuCI, moved from an A to an A+ on bufferbloat tests and enabled IRQbalance ([Flint 2 UK thread](https://www.reddit.com/r/GlInet/comments/18hjmvh/flint_2_finally_arrived_in_the_uk/)).
-- A Beryl GL-MT3000 owner in repeater mode with a commercial VPN got the best latency with SQM applied to the `wgclient` interface after disabling network acceleration ([SQM for Beryl](https://www.reddit.com/r/GlInet/comments/1851adq/sqm_for_beryl_glmt3000_read/)).
-- An MT3000 owner could not find QoS settings in LuCI under the Network tab after firmware 4.5.0 ([They killed QoS?](https://www.reddit.com/r/GlInet/comments/1apf1o9/they_killed_qos/)).
-- A Wake-on-LAN attempt combined port forwarding and DDNS (no-ip), with the service not starting in LuCI and ports reported unreachable ([Wake on Lan setup](https://www.reddit.com/r/GlInet/comments/16n29hx/wake_on_lan_wol_setup/)).
+- One Flint 2 owner switched off Network Acceleration, installed SQM QoS (Piece of Cake) in LuCI, moved from an A to an A+ on bufferbloat tests and enabled IRQbalance ([Flint 2 UK thread](https://www.reddit.com/r/glinet/comments/18hjmvh/flint_2_finally_arrived_in_the_uk/)).
+- A Beryl GL-MT3000 owner in repeater mode with a commercial VPN got the best latency with SQM applied to the `wgclient` interface after disabling network acceleration ([SQM for Beryl](https://www.reddit.com/r/glinet/comments/1851adq/sqm_for_beryl_glmt3000_read/)).
+- An MT3000 owner could not find QoS settings in LuCI under the Network tab after firmware 4.5.0 ([They killed QoS?](https://www.reddit.com/r/glinet/comments/1apf1o9/they_killed_qos/)).
+- A Wake-on-LAN attempt combined port forwarding and DDNS (no-ip), with the service not starting in LuCI and ports reported unreachable ([Wake on Lan setup](https://www.reddit.com/r/glinet/comments/16n29hx/wake_on_lan_wol_setup/)).
 
 ## Forum threads
 
@@ -77,9 +77,9 @@ Titles only.
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
-- [Security](https://www.reddit.com/r/GlInet/wiki/index/pages/security)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting)
+- [Security](https://www.reddit.com/r/glinet/wiki/index/pages/security)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 
