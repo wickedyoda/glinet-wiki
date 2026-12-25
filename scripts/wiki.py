@@ -169,6 +169,20 @@ def verify_links(path: Path):
     return problems, links
 
 
+def headings_1(text: str):
+    """Level-1 markdown headings, ignoring lines inside fenced code blocks."""
+    out = []
+    in_fence = False
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            continue
+        if not in_fence and re.match(r"^# .+$", line):
+            out.append(line)
+    return out
+
+
 def cmd_verify(args) -> int:
     problems, all_links = [], set()
     page_files = sorted(PAGES_DIR.glob("*.md"))
@@ -189,7 +203,7 @@ def cmd_verify(args) -> int:
                     problems.append(f"_sidebar.md: page not linked: {t}")
             continue
 
-        h1 = re.findall(r"^# .+$", text, flags=re.M)
+        h1 = headings_1(text)
         if len(h1) != 1:
             problems.append(f"{rel}: expected exactly one H1, found {len(h1)}")
         if rel.startswith("pages/") and rel != "pages/sources.md":
