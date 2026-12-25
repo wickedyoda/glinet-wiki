@@ -99,9 +99,9 @@ Forum threads on Wi-Fi topics include:
 
 ## Related pages
 
-- [Internet and WAN](https://www.reddit.com/r/GlInet/wiki/index/internet-wan)
-- [DNS and AdGuard Home](https://www.reddit.com/r/GlInet/wiki/index/dns-adguard)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting)
+- [Internet and WAN](https://www.reddit.com/r/GlInet/wiki/index/pages/internet-wan)
+- [DNS and AdGuard Home](https://www.reddit.com/r/GlInet/wiki/index/pages/dns-adguard)
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
