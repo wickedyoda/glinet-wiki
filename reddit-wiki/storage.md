@@ -1,6 +1,6 @@
 # Network Storage
 
-Network storage turns a USB drive or MicroSD(TF) card attached to a GL.iNet router into a shared drive that Wi-Fi clients can reach. The documented sharing methods are Samba, WebDAV and DLNA, and NTFS, FAT32 and EXT4 are supported formats ([Network Storage](https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/)). Routers with 32 MB of flash or less do not support network storage. This page covers the official sharing and access workflows, the related USB and power settings, and the storage problems users most often report. For fixes beyond what is here, see [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting).
+Network storage turns a USB drive or MicroSD(TF) card attached to a GL.iNet router into a shared drive that Wi-Fi clients can reach. The documented sharing methods are Samba, WebDAV and DLNA, and NTFS, FAT32 and EXT4 are supported formats ([Network Storage](https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/)). Routers with 32 MB of flash or less do not support network storage. This page covers the official sharing and access workflows, the related USB and power settings, and the storage problems users most often report. For fixes beyond what is here, see [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting).
 
 ## Before you start
 
@@ -73,14 +73,14 @@ If a USB modem such as a ZTE F50 hotspot drops out repeatedly, the docs attribut
 
 ## Community reports
 
-Users on r/GlInet describe recurring storage problems. These are community reports, not official positions:
+Users on r/glinet describe recurring storage problems. These are community reports, not official positions:
 
-- A blank shared-folder panel on a Brume 2 with an external SSD ([Can't Add Shared Folder](https://www.reddit.com/r/GlInet/comments/1cg3eqn/cant_add_shared_folder/)).
-- exFAT plus SMB plus macOS reported as a bad combination on a Slate AX; reformatting to NTFS and HFS+ made writing work, with slow read and write speeds ([USB storage on GL-AXT1800 Slate](https://www.reddit.com/r/GlInet/comments/19arkdw/usb_storage_on_glaxt1800_slate/)).
-- Read/write permissions for a Samba user not being enforced on a GL-AXT1800 running firmware 4.2.3 ([Read/Write access for Samba user](https://www.reddit.com/r/GlInet/comments/15ijrb9/readwrite_access_for_samba_user_isnt_being/)).
-- A GL-AR750S share set to Share via LAN and Writable that could not be reached over SMB from Linux or Android ([SMB is not working on GL-AR750S-Ext](https://www.reddit.com/r/GlInet/comments/14qli3g/smb_is_not_working_on_glar750sext/)).
-- Copying a file close to 1 GB to an exFAT USB stick causing an MT3000 to reboot mid-copy from Windows and macOS ([MT3000 crashes/reboots](https://www.reddit.com/r/GlInet/comments/1df9gr3/mt3000_crashesreboots_when_trying_to_copy_large/)).
-- A 64 GB USB stick detected on an AR750S but a 1 TB NVMe-to-USB enclosure not, on exFAT or NTFS ([AR750s max file system size](https://www.reddit.com/r/GlInet/comments/1c63f0y/ar750s_max_file_system_size/)).
+- A blank shared-folder panel on a Brume 2 with an external SSD ([Can't Add Shared Folder](https://www.reddit.com/r/glinet/comments/1cg3eqn/cant_add_shared_folder/)).
+- exFAT plus SMB plus macOS reported as a bad combination on a Slate AX; reformatting to NTFS and HFS+ made writing work, with slow read and write speeds ([USB storage on GL-AXT1800 Slate](https://www.reddit.com/r/glinet/comments/19arkdw/usb_storage_on_glaxt1800_slate/)).
+- Read/write permissions for a Samba user not being enforced on a GL-AXT1800 running firmware 4.2.3 ([Read/Write access for Samba user](https://www.reddit.com/r/glinet/comments/15ijrb9/readwrite_access_for_samba_user_isnt_being/)).
+- A GL-AR750S share set to Share via LAN and Writable that could not be reached over SMB from Linux or Android ([SMB is not working on GL-AR750S-Ext](https://www.reddit.com/r/glinet/comments/14qli3g/smb_is_not_working_on_glar750sext/)).
+- Copying a file close to 1 GB to an exFAT USB stick causing an MT3000 to reboot mid-copy from Windows and macOS ([MT3000 crashes/reboots](https://www.reddit.com/r/glinet/comments/1df9gr3/mt3000_crashesreboots_when_trying_to_copy_large/)).
+- A 64 GB USB stick detected on an AR750S but a 1 TB NVMe-to-USB enclosure not, on exFAT or NTFS ([AR750s max file system size](https://www.reddit.com/r/glinet/comments/1c63f0y/ar750s_max_file_system_size/)).
 
 ## Forum threads
 
@@ -95,9 +95,9 @@ Titles only; see the threads for details.
 
 ## Related pages
 
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
-- [Advanced](https://www.reddit.com/r/GlInet/wiki/index/pages/advanced)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting)
+- [Advanced](https://www.reddit.com/r/glinet/wiki/index/pages/advanced)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

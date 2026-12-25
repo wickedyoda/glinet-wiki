@@ -86,11 +86,11 @@ Acceleration moves packet forwarding from the CPU to dedicated hardware, raising
 
 ## Community reports
 
-Users on r/GlInet report:
+Users on r/glinet report:
 
-- Repeater scanning that found SSIDs only after selecting 2.4 GHz on Beryl AX (GL-MT3000). [Post](https://www.reddit.com/r/GlInet/comments/1axvgdm/disappointed_with_beryl_ax/)
-- Wi-Fi dropping on 5 GHz for distant devices with Flint 2 firmware 4.5.6. [Post](https://www.reddit.com/r/GlInet/comments/1b8kdls/wifi_keeps_dropping_on_flint2_with_latest_456/)
-- iOS devices failing to join the 2.4 GHz radio on Beryl AX while 5 GHz worked. [Post](https://www.reddit.com/r/GlInet/comments/1dveq1q/beryl_ax_issues_with_ios_devices_and_24g_spectrum/)
+- Repeater scanning that found SSIDs only after selecting 2.4 GHz on Beryl AX (GL-MT3000). [Post](https://www.reddit.com/r/glinet/comments/1axvgdm/disappointed_with_beryl_ax/)
+- Wi-Fi dropping on 5 GHz for distant devices with Flint 2 firmware 4.5.6. [Post](https://www.reddit.com/r/glinet/comments/1b8kdls/wifi_keeps_dropping_on_flint2_with_latest_456/)
+- iOS devices failing to join the 2.4 GHz radio on Beryl AX while 5 GHz worked. [Post](https://www.reddit.com/r/glinet/comments/1dveq1q/beryl_ax_issues_with_ios_devices_and_24g_spectrum/)
 
 Forum threads on Wi-Fi topics include:
 
@@ -99,10 +99,10 @@ Forum threads on Wi-Fi topics include:
 
 ## Related pages
 
-- [Internet and WAN](https://www.reddit.com/r/GlInet/wiki/index/pages/internet-wan)
-- [DNS and AdGuard Home](https://www.reddit.com/r/GlInet/wiki/index/pages/dns-adguard)
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Internet and WAN](https://www.reddit.com/r/glinet/wiki/index/pages/internet-wan)
+- [DNS and AdGuard Home](https://www.reddit.com/r/glinet/wiki/index/pages/dns-adguard)
+- [Troubleshooting](https://www.reddit.com/r/glinet/wiki/index/pages/troubleshooting)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 

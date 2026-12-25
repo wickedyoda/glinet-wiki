@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""GL.iNet & r/GlInet wiki maintenance tool.
+"""GL.iNet & r/glinet wiki maintenance tool.
 
 Subcommands
 -----------
 verify   Structure and link validation of the wiki markdown (offline, CI-safe).
          Add --live to HTTP-check every external URL (404/410 fail, blocked/5xx warn).
-query    Search the three source collections live: official docs, r/GlInet, forum.gl-inet.com.
+query    Search the three source collections live: official docs, r/glinet, forum.gl-inet.com.
 update   Refresh what can be refreshed mechanically:
            - flag docs URLs that are no longer in the live docs search indexes
            - rewrite same-host 301 redirects found by a live link check (with --write)
@@ -160,8 +160,8 @@ def verify_links(path: Path):
         if host not in ALLOWED_HOSTS:
             problems.append(f"{path.relative_to(ROOT)}: host not allowed: {target}")
             continue
-        if host in ("reddit.com", "www.reddit.com", "old.reddit.com") and "/r/GlInet" not in target:
-            problems.append(f"{path.relative_to(ROOT)}: reddit link outside r/GlInet: {target}")
+        if host in ("reddit.com", "www.reddit.com", "old.reddit.com") and "/r/glinet" not in target.lower():
+            problems.append(f"{path.relative_to(ROOT)}: reddit link outside r/glinet: {target}")
         if host == "forum.gl-inet.com":
             p = urllib.parse.urlparse(target).path
             if p not in ("", "/") and not re.match(r"^/t/[^/]+/\d+/?(?:\d+)?$", p) and not re.match(r"^/t/\d+/?(?:\d+)?$", p):
@@ -322,7 +322,7 @@ def cmd_query(args) -> int:
 
     if "reddit" in sources:
         limit = args.limit
-        params = {"subreddit": "GlInet", "limit": 100, "sort": "desc"}
+        params = {"subreddit": "glinet", "limit": 100, "sort": "desc"}
         if args.days:
             params["after"] = int(time.time() - args.days * 86400)
         url = "https://arctic-shift.photon-reddit.com/api/posts/search?" + urllib.parse.urlencode(params)
@@ -340,7 +340,7 @@ def cmd_query(args) -> int:
         for p in matched[:limit]:
             date = datetime.datetime.fromtimestamp(p["created_utc"], datetime.UTC).strftime("%Y-%m-%d")
             title = (p.get("title") or "").strip()
-            link = "https://www.reddit.com" + ("/r/GlInet" if not (p.get("permalink") or "").startswith("/r/GlInet") else "") + (p.get("permalink") or "")
+            link = "https://www.reddit.com" + ("/r/glinet" if not (p.get("permalink") or "").startswith("/r/glinet") else "") + (p.get("permalink") or "")
             hits.append((p.get("score", 0), "reddit", f"{date} · {p.get('num_comments', 0)} comments", title, link, ""))
 
     if "forum" in sources:
@@ -395,7 +395,7 @@ def collect_wiki_urls():
 
 def recent_threads(days: int, limit: int):
     items = []
-    params = {"subreddit": "GlInet", "limit": 100, "sort": "desc",
+    params = {"subreddit": "glinet", "limit": 100, "sort": "desc",
               "after": int(time.time() - days * 86400)}
     try:
         data = fetch_json("https://arctic-shift.photon-reddit.com/api/posts/search?" + urllib.parse.urlencode(params), timeout=60).get("data", [])
@@ -409,7 +409,7 @@ def recent_threads(days: int, limit: int):
         date = datetime.datetime.fromtimestamp(p["created_utc"], datetime.UTC).strftime("%Y-%m-%d")
         perm = p.get("permalink") or ""
         link = "https://www.reddit.com" + perm
-        items.append({"date": date, "source": "r/GlInet", "title": title, "url": link,
+        items.append({"date": date, "source": "r/glinet", "title": title, "url": link,
                       "meta": f"{p.get('num_comments', 0)} comment" + ("" if p.get("num_comments") == 1 else "s"),
                       "rank": (p.get("num_comments") or 0) + (p.get("score") or 0)})
     try:
@@ -537,14 +537,14 @@ def cmd_update(args) -> int:
 # --------------------------------------------------------------------------- main
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="GL.iNet & r/GlInet wiki maintenance tool")
+    ap = argparse.ArgumentParser(description="GL.iNet & r/glinet wiki maintenance tool")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     v = sub.add_parser("verify", help="validate structure and links")
     v.add_argument("--live", action="store_true", help="HTTP-check every external URL (404/410 fail, others warn)")
     v.set_defaults(func=cmd_verify)
 
-    q = sub.add_parser("query", help="search docs, r/GlInet and forum.gl-inet.com")
+    q = sub.add_parser("query", help="search docs, r/glinet and forum.gl-inet.com")
     q.add_argument("terms", nargs="+")
     q.add_argument("--source", choices=["all", "docs", "reddit", "forum"], default="all")
     q.add_argument("--limit", type=int, default=8)

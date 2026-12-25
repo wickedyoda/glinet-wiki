@@ -16,7 +16,7 @@ Three English documentation repositories from the [gl-inet](https://github.com/g
 
 Each page was indexed with its title, headings, canonical URL and body text. Official docs are treated as the authoritative source for product behaviour in this wiki.
 
-### 2. r/GlInet (Reddit)
+### 2. r/glinet (Reddit)
 
 - **2,200 posts** from **2020-09-19 to 2024-07-28** (the subreddit has existed since September 2020).
 - Each post record includes title, body text (selftext), score, comment count, date, flair and permalink.
@@ -39,7 +39,7 @@ Official support pages referenced in tutorials (for example the GL.iNet app help
 
 ## What the wiki contains and how it was built
 
-- **Topic pages** were drafted from evidence packs: for each page, the most relevant official-docs pages were extracted in full, alongside the highest-engagement r/GlInet posts matching the topic and the most-viewed forum topic titles in the same category.
+- **Topic pages** were drafted from evidence packs: for each page, the most relevant official-docs pages were extracted in full, alongside the highest-engagement r/glinet posts matching the topic and the most-viewed forum topic titles in the same category.
 - **Official statements** are paraphrased or quoted from the documentation and linked inline to the docs page.
 - **Community reports** are labelled as such and linked to the specific Reddit post they came from. They are presented as what users reported, not as verified facts.
 - **Forum pointers** list threads whose titles match the topic so readers can follow the discussion on the forum itself.

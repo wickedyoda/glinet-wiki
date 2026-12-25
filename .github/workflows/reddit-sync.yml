@@ -40,7 +40,7 @@ jobs:
           python-version: "3.12"
       - name: Regenerate Reddit export
         run: python3 scripts/reddit_export.py
-      - name: Sync to r/GlInet wiki
+      - name: Sync to r/glinet wiki
         if: ${{ env.REDDIT_CLIENT_ID != '' }}
         run: python3 scripts/reddit_sync.py ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Note skipped sync

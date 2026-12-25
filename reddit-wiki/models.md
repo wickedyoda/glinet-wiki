@@ -87,7 +87,7 @@ Details stated in the guides:
 | Velica 7 Mesh Hub | GL-VB7200BE | — | [User guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-vb7200be/) |
 | Velica 7 Mesh Node | GL-VB3600BE | — | [User guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-vb3600be/) |
 
-Documentation for these two mesh devices consists of user-guide pages only; neither has an overview section. See [Wi-Fi](https://www.reddit.com/r/GlInet/wiki/index/pages/wifi) for mesh behaviour.
+Documentation for these two mesh devices consists of user-guide pages only; neither has an overview section. See [Wi-Fi](https://www.reddit.com/r/glinet/wiki/index/pages/wifi) for mesh behaviour.
 
 ## Special and IoT devices
 
@@ -104,7 +104,7 @@ Documentation for these two mesh devices consists of user-guide pages only; neit
 
 ## KVM products
 
-GL.iNet's KVM-over-IP devices are documented separately. Documented models include Comet 5G (GL-RM10RC), Comet (GL-RM1) V1/V2, Comet X (GL-RM4PE), Comet PoE (GL-RM1PE), Comet Pro (GL-RM10), Comet Q (GL-RMQ1), Fingerbot (FGB-01) and the ATX Board (GL-ATXPC); see [KVM](https://www.reddit.com/r/GlInet/wiki/index/pages/kvm).
+GL.iNet's KVM-over-IP devices are documented separately. Documented models include Comet 5G (GL-RM10RC), Comet (GL-RM1) V1/V2, Comet X (GL-RM4PE), Comet PoE (GL-RM1PE), Comet Pro (GL-RM10), Comet Q (GL-RMQ1), Fingerbot (FGB-01) and the ATX Board (GL-ATXPC); see [KVM](https://www.reddit.com/r/glinet/wiki/index/pages/kvm).
 
 ## Other user-guide pages in the documentation index
 
@@ -112,25 +112,25 @@ The documentation index also lists Marble (GL-B3000), Creta (GL-AR750), Cirrus (
 
 ## Choosing a model
 
-Recurring comparisons in the subreddit archive are listed below. These threads are community discussions, not official guidance; users on r/GlInet report their own experience in each.
+Recurring comparisons in the subreddit archive are listed below. These threads are community discussions, not official guidance; users on r/glinet report their own experience in each.
 
-- **Slate AX against Beryl AX** is the most repeated question, raised in [Slate AX (GL-AXT1800) or Beryl AX (GL-MT3000)?](https://www.reddit.com/r/GlInet/comments/17p5gfw/slate_ax_glaxt1800_or_beryl_ax_glmt3000/), [Beryl AX GL-MT3000 or Slate AX GL-AXT1800? Travel Router](https://www.reddit.com/r/GlInet/comments/16rfwai/beryl_ax_glmt3000_or_slate_ax_glaxt1800_travel/), [Beryl AX (GL-MT3000) vs. Slate AX (GL-AXT1800) for Travel/VPN](https://www.reddit.com/r/GlInet/comments/143gjdx/beryl_ax_glmt3000_vs_slate_ax_glaxt1800_for/). A dedicated forum thread on the same comparison is titled [Differences GL-MT3000 and GL-AXT1800](https://forum.gl-inet.com/t/differences-gl-mt3000-and-gl-axt1800/25503).
-- **Two routers, one at home and one travelling**, is the next most common shape: [Best pair of routers for a VPN server + VPN client?](https://www.reddit.com/r/GlInet/comments/14osrc0/best_pair_of_routers_for_a_vpn_server_vpn_client/), [Which two routers to use for home VPN network setup?](https://www.reddit.com/r/GlInet/comments/1bzcy5u/which_two_routers_to_use_for_home_vpn_network/), [Need Help Setting Up WireGuard VPN on GL.iNet Routers (Beryl as Server, Opal as Client)](https://www.reddit.com/r/GlInet/comments/1cimmnd/need_help_setting_up_wireguard_vpn_on_glinet/) and [Digital Nomad here - Seeking some advice from experts!](https://www.reddit.com/r/GlInet/comments/1ctt223/digital_nomad_here_seeking_some_advice_from/), where the poster describes a Flint (AX1800) at home with a Beryl AX (GL-MT3000) travelling.
-- **Entry-level travel models** are compared in [Recommend me a Portable Router](https://www.reddit.com/r/GlInet/comments/12ueot5/recommend_me_a_portable_router/), which asks about the GL-A1300 (Slate Plus), GL-SFT1200 (Opal) and GL-MT1300 (Beryl).
-- **Cheaper models and tethering**: [GL.iNet GL-SFT1200 (Opal) or GL.iNet Mango question. USB tether to Ethernet](https://www.reddit.com/r/GlInet/comments/175j9mu/glinet_glsft1200_opal_or_glinet_mango_question/) asks whether a phone's mobile data can be tethered and passed to a PC over Ethernet, and [Beryl AX (GL-MT3000) and List of supported VPNs](https://www.reddit.com/r/GlInet/comments/1aphfza/beryl_ax_glmt3000_and_list_of_supported_vpns/) asks about VPN providers outside the documented list.
-- **Home-router upgrades**: [Flint 2 (GL-MT6000)](https://www.reddit.com/r/GlInet/comments/156qlpl/flint_2_glmt6000/) is from an owner of the original Flint (AX1800) considering an upgrade.
-- **Cellular and SIM**: [New GL-X3000 Spitz AX owner (T-Mobile Home Internet)](https://www.reddit.com/r/GlInet/comments/15ukqvv/new_glx3000_spitz_ax_owner_tmobile_home_internet/) describes a SIM swap and IMEI step on a Spitz AX, and [Beryl AX (GL-MT3000)](https://www.reddit.com/r/GlInet/comments/171drmk/beryl_ax_glmt3000/) asks about approved cellular dongles for a travel router.
+- **Slate AX against Beryl AX** is the most repeated question, raised in [Slate AX (GL-AXT1800) or Beryl AX (GL-MT3000)?](https://www.reddit.com/r/glinet/comments/17p5gfw/slate_ax_glaxt1800_or_beryl_ax_glmt3000/), [Beryl AX GL-MT3000 or Slate AX GL-AXT1800? Travel Router](https://www.reddit.com/r/glinet/comments/16rfwai/beryl_ax_glmt3000_or_slate_ax_glaxt1800_travel/), [Beryl AX (GL-MT3000) vs. Slate AX (GL-AXT1800) for Travel/VPN](https://www.reddit.com/r/glinet/comments/143gjdx/beryl_ax_glmt3000_vs_slate_ax_glaxt1800_for/). A dedicated forum thread on the same comparison is titled [Differences GL-MT3000 and GL-AXT1800](https://forum.gl-inet.com/t/differences-gl-mt3000-and-gl-axt1800/25503).
+- **Two routers, one at home and one travelling**, is the next most common shape: [Best pair of routers for a VPN server + VPN client?](https://www.reddit.com/r/glinet/comments/14osrc0/best_pair_of_routers_for_a_vpn_server_vpn_client/), [Which two routers to use for home VPN network setup?](https://www.reddit.com/r/glinet/comments/1bzcy5u/which_two_routers_to_use_for_home_vpn_network/), [Need Help Setting Up WireGuard VPN on GL.iNet Routers (Beryl as Server, Opal as Client)](https://www.reddit.com/r/glinet/comments/1cimmnd/need_help_setting_up_wireguard_vpn_on_glinet/) and [Digital Nomad here - Seeking some advice from experts!](https://www.reddit.com/r/glinet/comments/1ctt223/digital_nomad_here_seeking_some_advice_from/), where the poster describes a Flint (AX1800) at home with a Beryl AX (GL-MT3000) travelling.
+- **Entry-level travel models** are compared in [Recommend me a Portable Router](https://www.reddit.com/r/glinet/comments/12ueot5/recommend_me_a_portable_router/), which asks about the GL-A1300 (Slate Plus), GL-SFT1200 (Opal) and GL-MT1300 (Beryl).
+- **Cheaper models and tethering**: [GL.iNet GL-SFT1200 (Opal) or GL.iNet Mango question. USB tether to Ethernet](https://www.reddit.com/r/glinet/comments/175j9mu/glinet_glsft1200_opal_or_glinet_mango_question/) asks whether a phone's mobile data can be tethered and passed to a PC over Ethernet, and [Beryl AX (GL-MT3000) and List of supported VPNs](https://www.reddit.com/r/glinet/comments/1aphfza/beryl_ax_glmt3000_and_list_of_supported_vpns/) asks about VPN providers outside the documented list.
+- **Home-router upgrades**: [Flint 2 (GL-MT6000)](https://www.reddit.com/r/glinet/comments/156qlpl/flint_2_glmt6000/) is from an owner of the original Flint (AX1800) considering an upgrade.
+- **Cellular and SIM**: [New GL-X3000 Spitz AX owner (T-Mobile Home Internet)](https://www.reddit.com/r/glinet/comments/15ukqvv/new_glx3000_spitz_ax_owner_tmobile_home_internet/) describes a SIM swap and IMEI step on a Spitz AX, and [Beryl AX (GL-MT3000)](https://www.reddit.com/r/glinet/comments/171drmk/beryl_ax_glmt3000/) asks about approved cellular dongles for a travel router.
 
 Forum threads as further reading (titles and metadata only): [Meet Flint 2 (GL-MT6000)](https://forum.gl-inet.com/t/meet-flint-2-gl-mt6000/31654), [Flint 2 (GL-MT6000 ) - bug reports - collective thread](https://forum.gl-inet.com/t/flint-2-gl-mt6000-bug-reports-collective-thread/35608), [Flint 3 (GL-BE9300) Discussion Thread](https://forum.gl-inet.com/t/flint-3-gl-be9300-discussion-thread/60345), [Meet Mudi 7 (GL-E5800) & Thanksgiving Giveaway](https://forum.gl-inet.com/t/meet-mudi-7-gl-e5800-thanksgiving-giveaway/65945), [Slate 7 pro (GL-BE10000)](https://forum.gl-inet.com/t/slate-7-pro-gl-be10000/66057), [Wi-Fi 6 Travel Router (GL-AXT1800) is Coming Soon!](https://forum.gl-inet.com/t/wi-fi-6-travel-router-gl-axt1800-is-coming-soon/20005), [GL-SFT1200 Opal OpenWrt Support](https://forum.gl-inet.com/t/gl-sft1200-opal-openwrt-support/21063) and [Critical Problem Notification for GL-MT2500/GL-X3000/GL-XE3000](https://forum.gl-inet.com/t/critical-problem-notification-for-gl-mt2500-gl-x3000-gl-xe3000/56261).
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/pages/getting-started)
-- [FAQ](https://www.reddit.com/r/GlInet/wiki/index/pages/faq)
-- [Cellular](https://www.reddit.com/r/GlInet/wiki/index/pages/cellular)
-- [KVM](https://www.reddit.com/r/GlInet/wiki/index/pages/kvm)
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/pages/vpn)
-- [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Getting started](https://www.reddit.com/r/glinet/wiki/index/pages/getting-started)
+- [FAQ](https://www.reddit.com/r/glinet/wiki/index/pages/faq)
+- [Cellular](https://www.reddit.com/r/glinet/wiki/index/pages/cellular)
+- [KVM](https://www.reddit.com/r/glinet/wiki/index/pages/kvm)
+- [VPN & remote access](https://www.reddit.com/r/glinet/wiki/index/pages/vpn)
+- [Home](https://www.reddit.com/r/glinet/wiki/index)
 
 ## Sources
 
