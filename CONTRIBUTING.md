@@ -30,6 +30,34 @@ python3 scripts/wiki.py update --write    # apply redirect fixes and refresh rec
 
 `verify` runs in CI on every pull request and on pushes to `main`, and is a required check for merging.
 
+## CI checks and container image
+
+Every pull request and push to `main` runs:
+
+- `Validate wiki` — `scripts/wiki.py verify` + `reddit_export.py --check` + Python compile check
+- `gitleaks` — secret scan of the full history
+- `CodeQL` — python, security-extended (PR + main + weekly)
+- `Scorecard` — OpenSSF Scorecard (main + weekly)
+
+On `main`, once **every** check on the commit passes, the `build-image` job builds
+the docsify site image (`Dockerfile`, nginx), scans it with Trivy (HIGH/CRITICAL
+to code scanning, fails on unfixed CRITICAL) and pushes it to GHCR:
+
+- `ghcr.io/wickedyoda/glinet-wiki:latest`
+- `ghcr.io/wickedyoda/glinet-wiki:sha-<full commit sha>`
+
+```bash
+docker run --rm -p 8080:80 ghcr.io/wickedyoda/glinet-wiki:latest
+# http://localhost:8080
+```
+
+## Updating the Reddit wiki
+
+The r/GlInet subreddit wiki (`index`, `index/<slug>`) is updated from
+`reddit-wiki/` in this repo — either by the Devvit app (`glinet-tracking`, runs
+hourly plus a moderator menu action) or by the `Sync wiki to Reddit` workflow
+when the Reddit OAuth secrets are configured (see below).
+
 ## Reddit wiki export
 
 `reddit-wiki/` holds Reddit-ready copies of every page (flat markdown, links
