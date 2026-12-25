@@ -22,7 +22,7 @@ SRC_PAGES = ROOT / "pages"
 OUT = ROOT / "reddit-wiki"
 WIKI_URL = "https://www.reddit.com/r/GlInet/wiki/"
 WIKI_INDEX = WIKI_URL + "index"
-WIKI_PAGES = WIKI_INDEX + "/"
+WIKI_PAGES = WIKI_INDEX + "/pages/"
 
 REL_LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)#\s]+\.md)(#[^)\s]*)?\)")
 HTML_COMMENT_RE = re.compile(r"<!--.*?-->\n?", re.S)
@@ -75,15 +75,15 @@ The subreddit wiki lives at https://www.reddit.com/r/GlInet/wiki/
 
 1. As a moderator with `wiki` permissions open
    **https://www.reddit.com/r/GlInet/wiki/create**.
-2. Create a page for each file under `index/`, using the file name without
-   `.md` as the page name (e.g. `getting-started.md` -> page
-   `index/getting-started`), and paste the file content in the **Markdown**
-   editor (not the Fancy Pants editor). `index.md` is the existing landing
+2. Create a page for each topic file under `index/pages/`, using the file name
+   without `.md` as the page name (e.g. `getting-started.md` -> page
+   `index/pages/getting-started`), and paste the file content in the
+   **Markdown** editor (not the Fancy Pants editor). `index.md` is the landing
    page `index` itself.
 3. The index page links to the existing wiki pages (`index/helpful-links`,
    `index/glinet_social_media`, `index/kb/asking_for_help`) as well as to the
    topic pages, so keep those links when editing it.
-4. Every page carries fixed `https://www.reddit.com/r/GlInet/wiki/index/<slug>`
+4. Every page carries fixed `https://www.reddit.com/r/GlInet/wiki/index/pages/<slug>`
    links, so the pages can be created in any order.
 
 ## Slug map

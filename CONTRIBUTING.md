@@ -53,7 +53,7 @@ docker run --rm -p 8080:80 ghcr.io/wickedyoda/glinet-wiki:latest
 
 ## Updating the Reddit wiki
 
-The r/GlInet subreddit wiki (`index`, `index/<slug>`) is updated from
+The r/GlInet subreddit wiki (`index`, `index/pages/<slug>`) is updated from
 `reddit-wiki/` in this repo — either by the Devvit app (`glinet-tracking`, runs
 hourly plus a moderator menu action) or by the `Sync wiki to Reddit` workflow
 when the Reddit OAuth secrets are configured (see below).
@@ -91,7 +91,7 @@ One-time setup (must be done by the moderator account that owns the app):
    `REDDIT_REFRESH_TOKEN` (Settings → Secrets and variables → Actions).
    Optional variable `REDDIT_USER_AGENT` overrides the default user agent.
 
-Pages map to Reddit wiki names `index` and `index/<slug>`; unchanged pages are
+Pages map to Reddit wiki names `index` and `index/pages/<slug>`; unchanged pages are
 skipped and the edit reason reads "Sync from github.com/wickedyoda/glinet-wiki".
 
 ## Local preview

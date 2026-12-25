@@ -106,10 +106,10 @@ Forum threads (titles only): [\[Feature request\] Replace Wireguard with Amnezia
 
 ## Related pages
 
-- [Internet & WAN](https://www.reddit.com/r/GlInet/wiki/index/internet-wan) — WAN, DDNS and port forwarding for VPN servers.
-- [DNS & AdGuard](https://www.reddit.com/r/GlInet/wiki/index/dns-adguard) — DNS modes and AdGuard Home.
-- [Models](https://www.reddit.com/r/GlInet/wiki/index/models) — router table.
-- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/troubleshooting) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
+- [Internet & WAN](https://www.reddit.com/r/GlInet/wiki/index/pages/internet-wan) — WAN, DDNS and port forwarding for VPN servers.
+- [DNS & AdGuard](https://www.reddit.com/r/GlInet/wiki/index/pages/dns-adguard) — DNS modes and AdGuard Home.
+- [Models](https://www.reddit.com/r/GlInet/wiki/index/pages/models) — router table.
+- [Troubleshooting](https://www.reddit.com/r/GlInet/wiki/index/pages/troubleshooting) and [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
 

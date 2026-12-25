@@ -12,7 +12,7 @@ Existing pages on this wiki:
 - [GL.iNet social media](https://www.reddit.com/r/GlInet/wiki/index/glinet_social_media)
 - [Asking for help](https://www.reddit.com/r/GlInet/wiki/index/kb/asking_for_help)
 
-The topic pages below live alongside them under `index/<page>` on the wiki.
+The topic pages below live alongside them under `index/pages/<page>` on the wiki.
 
 ## Start here
 

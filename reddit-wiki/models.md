@@ -87,7 +87,7 @@ Details stated in the guides:
 | Velica 7 Mesh Hub | GL-VB7200BE | — | [User guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-vb7200be/) |
 | Velica 7 Mesh Node | GL-VB3600BE | — | [User guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-vb3600be/) |
 
-Documentation for these two mesh devices consists of user-guide pages only; neither has an overview section. See [Wi-Fi](https://www.reddit.com/r/GlInet/wiki/index/wifi) for mesh behaviour.
+Documentation for these two mesh devices consists of user-guide pages only; neither has an overview section. See [Wi-Fi](https://www.reddit.com/r/GlInet/wiki/index/pages/wifi) for mesh behaviour.
 
 ## Special and IoT devices
 
@@ -104,7 +104,7 @@ Documentation for these two mesh devices consists of user-guide pages only; neit
 
 ## KVM products
 
-GL.iNet's KVM-over-IP devices are documented separately. Documented models include Comet 5G (GL-RM10RC), Comet (GL-RM1) V1/V2, Comet X (GL-RM4PE), Comet PoE (GL-RM1PE), Comet Pro (GL-RM10), Comet Q (GL-RMQ1), Fingerbot (FGB-01) and the ATX Board (GL-ATXPC); see [KVM](https://www.reddit.com/r/GlInet/wiki/index/kvm).
+GL.iNet's KVM-over-IP devices are documented separately. Documented models include Comet 5G (GL-RM10RC), Comet (GL-RM1) V1/V2, Comet X (GL-RM4PE), Comet PoE (GL-RM1PE), Comet Pro (GL-RM10), Comet Q (GL-RMQ1), Fingerbot (FGB-01) and the ATX Board (GL-ATXPC); see [KVM](https://www.reddit.com/r/GlInet/wiki/index/pages/kvm).
 
 ## Other user-guide pages in the documentation index
 
@@ -125,11 +125,11 @@ Forum threads as further reading (titles and metadata only): [Meet Flint 2 (GL-M
 
 ## Related pages
 
-- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/getting-started)
-- [FAQ](https://www.reddit.com/r/GlInet/wiki/index/faq)
-- [Cellular](https://www.reddit.com/r/GlInet/wiki/index/cellular)
-- [KVM](https://www.reddit.com/r/GlInet/wiki/index/kvm)
-- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/vpn)
+- [Getting started](https://www.reddit.com/r/GlInet/wiki/index/pages/getting-started)
+- [FAQ](https://www.reddit.com/r/GlInet/wiki/index/pages/faq)
+- [Cellular](https://www.reddit.com/r/GlInet/wiki/index/pages/cellular)
+- [KVM](https://www.reddit.com/r/GlInet/wiki/index/pages/kvm)
+- [VPN & remote access](https://www.reddit.com/r/GlInet/wiki/index/pages/vpn)
 - [Home](https://www.reddit.com/r/GlInet/wiki/index)
 
 ## Sources
