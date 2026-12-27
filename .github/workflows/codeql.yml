@@ -28,7 +28,11 @@ jobs:
       - name: Initialize CodeQL
         uses: github/codeql-action/init@107d1bed955603d0450c957e04541fd3660ec063 # v3
         with:
+          # These scripts are standard-library only (urllib, no requests) and the site is
+          # static markdown/nginx, so there is no dependency manifest to build from.
+          # Declaring "none" stops the analysis failing with "no build mode detected".
           languages: python
+          build-mode: none
           queries: security-extended
       - name: Analyze
         uses: github/codeql-action/analyze@107d1bed955603d0450c957e04541fd3660ec063 # v3

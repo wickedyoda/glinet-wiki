@@ -15,7 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       security-events: write
-      id-token: write
+      # Attestation publishing needs the dedicated `attestations: write` permission;
+      # without it scorecard-action logs "Cannot attest and publish: Results are not
+      # signed! Required permissions: security-events: write, attestations: write".
+      attestations: write
       contents: read
       actions: read
     steps:

@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # Keep the digest-pinned nginx:alpine base image current (the Dockerfile pins by digest,
+  # so dependabot has to propose the refresh — nothing else moves it).
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: weekly
+      time: "06:10"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+
+  # The workflows pin every action to a commit SHA; this keeps those SHAs current.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      time: "06:20"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(ci)"

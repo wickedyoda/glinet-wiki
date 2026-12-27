@@ -77,3 +77,8 @@ nginx), scans it with Trivy and publishes it:
 docker run --rm -p 8080:80 ghcr.io/wickedyoda/glinet-wiki:latest
 # http://localhost:8080
 ```
+
+The image pins `nginx:alpine` by digest and runs `apk upgrade` before copying the site, so
+the published layer carries the current busybox/`ssl_client`/zlib releases and the Trivy
+gate stays at zero findings. Dependabot keeps both the base digest and the SHA-pinned
+actions current. Vulnerabilities are reported privately — see [SECURITY.md](SECURITY.md).
