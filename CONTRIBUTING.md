@@ -36,8 +36,24 @@ Every pull request and push to `main` runs:
 
 - `Validate wiki` — `scripts/wiki.py verify` + `reddit_export.py --check` + Python compile check
 - `gitleaks` — secret scan of the full history
-- `CodeQL` — python, security-extended (PR + main + weekly)
-- `Scorecard` — OpenSSF Scorecard (main + weekly)
+- `CodeQL` — python, security-extended, `build-mode: none` (the scripts are standard-library
+  only, so there is nothing to build) — PR + main + weekly
+- `Scorecard` — OpenSSF Scorecard, with `attestations: write` so the results are signed and
+  published to the badge attestation store (main + weekly)
+
+Report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+### Keeping the base image clean
+
+The Dockerfile pins `nginx:alpine` by digest **and** runs `apk upgrade` before copying the
+site. The pinned nginx layer lags the Alpine 3.24 repository, so without the upgrade the
+published image carries busybox/`ssl_client`/zlib CVEs that Trivy reports on every build.
+When `dependabot/docker` proposes a base refresh, keep the `apk upgrade` line — it is what
+makes `trivy image` return zero findings.
+
+```bash
+docker build -t glinet-wiki:scan . && trivy image --severity HIGH,CRITICAL --ignore-unfixed glinet-wiki:scan
+```
 
 On `main`, once **every** check on the commit passes, the `build-image` job builds
 the docsify site image (`Dockerfile`, nginx), scans it with Trivy (HIGH/CRITICAL
