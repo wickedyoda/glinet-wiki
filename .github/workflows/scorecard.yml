@@ -15,9 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       security-events: write
-      # Attestation publishing needs the dedicated `attestations: write` permission;
-      # without it scorecard-action logs "Cannot attest and publish: Results are not
-      # signed! Required permissions: security-events: write, attestations: write".
+      # Both OIDC permissions are required for `publish_results: true`:
+      #  - id-token: write mints the short-lived OIDC token the action uses to get a Fulcio
+      #    signing certificate. Without it the run logs "error obtaining token: expired_token",
+      #    retries for ~15 minutes and then fails, which also fails build-image's wait-gate.
+      #  - attestations: write stores the signed result ("Cannot attest and publish: Results
+      #    are not signed!" without it).
+      id-token: write
       attestations: write
       contents: read
       actions: read
