@@ -51,6 +51,7 @@ ALLOWED_HOSTS = {
     "docsify.js.org",
     "arctic-shift.photon-reddit.com",
     "wickedyoda.github.io",
+    "tailscale.com", "www.tailscale.com",
 }
 
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
