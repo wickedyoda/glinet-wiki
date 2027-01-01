@@ -66,6 +66,51 @@ AmneziaWG is a WireGuard-based protocol with built-in obfuscation. The obfuscati
 
 Each has an interface guide: [Tailscale](https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/), [ZeroTier](https://docs.gl-inet.com/router/en/4/interface_guide/zerotier/) and [Tor](https://docs.gl-inet.com/router/en/4/interface_guide/tor/).
 
+Tailscale has been on the routers since firmware v4.2, under **APPLICATIONS** -> **Tailscale**. The docs flag four things up front: it is in **beta**; it is WireGuard-based, so it is not recommended alongside OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier, AstroWarp or GoodPAS (routing conflicts); some models on v4.2 or later still lack the memory for it (the unsupported list includes the Opal GL-SFT1200, Beryl GL-MT1300 and Mudi GL-E750); and joining uses the **Device Bind Link** the page shows once Tailscale is enabled and applied.
+
+### Subnets and exit nodes in the web UI
+
+- **Advertise WAN Subnets** and **Advertise LAN Subnets** (named **Allow Remote Access WAN** / **Allow Remote Access LAN** on firmware v4.8 and earlier) publish the router's upstream and LAN subnets. A route only works after you approve it in the Tailscale Admin Console: three-dot menu on the router -> **Edit route settings** -> tick the subnet -> **Save**.
+- **Custom Exit Nodes** sends a connected LAN's traffic out through a tailnet exit node. To make the router itself the exit node, enable **Run exit node** on the Tailscale page, then approve it in the Admin Console under **Edit exit node** -> **Allow exit node routing for <router>**.
+- Enable **Disable Key Expiry** on an exit node so an expiring key does not cut remote access.
+
+### Tailscale from the command line (SSH)
+
+The binary lives at `/usr/sbin/tailscale` and is not always on `$PATH` in a non-interactive SSH session, so use the full path. The GUI drives it through `/usr/bin/gl_tailscale`; read that script before changing preferences from the shell.
+
+Check state and address:
+
+```bash
+/usr/sbin/tailscale status
+/usr/sbin/tailscale ip -4
+```
+
+Bring the tunnel up with settings, or flip one preference with `set`:
+
+```bash
+/usr/sbin/tailscale up --accept-routes --advertise-routes=192.168.8.0/24
+/usr/sbin/tailscale set --advertise-exit-node
+/usr/sbin/tailscale set --exit-node=<exit-node-100.x.y.z> --exit-node-allow-lan-access
+```
+
+- `tailscale up` expects the full set of desired settings — flags you omit fall back to defaults, and `--reset` clears every preference the GUI set. `tailscale set` changes only the flags you pass, so prefer it for a single toggle.
+- Common flags: `--accept-routes` (accept subnet routes other nodes advertise; the GL script passes it), `--advertise-routes=` (comma-separated subnets), `--advertise-exit-node`, `--exit-node=<ip|name>`, `--exit-node-allow-lan-access`, `--accept-dns=false` (the GL script also passes this), `--ssh` (Tailscale SSH), `--shields-up` (block incoming tailnet connections).
+
+Diagnose with:
+
+```bash
+/usr/sbin/tailscale ping <host-or-100.x.y.z>
+/usr/sbin/tailscale netcheck
+/usr/sbin/tailscale exit-node list
+/usr/sbin/tailscale whois <100.x.y.z>
+```
+
+`tailscale serve` publishes a local port to your tailnet only; `tailscale funnel` publishes it to the public internet. Both need HTTPS certificates (MagicDNS and HTTPS enabled in the admin console), Funnel also needs enabling there, and serving files or directories requires root.
+
+#### Making CLI flags persist
+
+A flag set from the shell does not survive the GUI re-applying Tailscale or a reboot: the startup script runs `timeout 10 /usr/sbin/tailscale up --reset --accept-routes $param --timeout 3s --accept-dns=false`, and `--reset` drops anything not built into `$param`. Community threads work around it by editing `/usr/bin/gl_tailscale` (the `tailscale up` line, around line 73) and adding the wanted flag, e.g. `--advertise-exit-node` or extra `--advertise-routes=` subnets. The edit persists until a firmware upgrade or factory reset. (Community reports, forum.gl-inet.com.)
+
 ## Provider-specific guides
 
 - [NordVPN with a dedicated IP](https://docs.gl-inet.com/router/en/4/tutorials/how_to_connect_to_nordvpn_with_dedicated_ip_on_glinet_routers/): download the `.ovpn` for the assigned server, get service credentials from Manual Setup, upload both under the OpenVPN tab, verify the exit IP.
@@ -125,3 +170,8 @@ Forum threads (titles only): [\[Feature request\] Replace Wireguard with Amnezia
 - [Why is my VPN speed slower than expected?](https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/)
 - [How to access OpenVPN client LAN side from Server](https://docs.gl-inet.com/router/en/4/tutorials/openvpn_server_access_client_lan_side/)
 - [WireGuard DNS not being used? (r/glinet)](https://www.reddit.com/r/glinet/comments/171z7ux/wireguard_dns_not_being_used/)
+- [Tailscale (GL.iNet router docs)](https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/)
+- [Tailscale CLI reference (Tailscale docs)](https://tailscale.com/docs/reference/tailscale-cli)
+- [How to advertise custom subnets in Tailscale? (forum.gl-inet.com)](https://forum.gl-inet.com/t/how-to-advertise-custom-subnets-in-tailscale/65853)
+- [Tailscale 'Exit Node' on GL.iNet Routers? (forum.gl-inet.com)](https://forum.gl-inet.com/t/tailscale-exit-node-on-gl-inet-routers/49088)
+- [Tailscale Exit Node - MT6000 (forum.gl-inet.com)](https://forum.gl-inet.com/t/tailscale-exit-node-mt6000/64788)
